@@ -7509,7 +7509,7 @@
       "barrio": "Villa Ortúzar"
     }
   },
-  "last_run": "2026-11-27T19:30:21.065114",
+  "last_run": "2026-11-28T17:04:33.129098",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8324,6 +8324,17 @@
       "median_price": 93000,
       "super_deals_count": 28,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-11-28",
+      "timestamp": "2026-11-28T17:04:33.213414",
+      "total_properties": 63,
+      "new_today": 63,
+      "avg_usd_m2": 1510,
+      "min_price": 55000,
+      "median_price": 93000,
+      "super_deals_count": 28,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
@@ -8365,7 +8376,7 @@
       "usd_m2_formatted": "USD 2.083/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-16",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-16T16:00:20.821408"
     },
     "ZPROP-60714480": {
@@ -8406,7 +8417,7 @@
       "usd_m2_formatted": "USD 1.500/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-16",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-16T16:00:20.821408"
     },
     "ZPROP-60717748": {
@@ -8447,7 +8458,7 @@
       "usd_m2_formatted": "USD 1.831/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-16",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-16T16:00:20.821408"
     },
     "ZPROP-60728993": {
@@ -8488,7 +8499,7 @@
       "usd_m2_formatted": "USD 1.537/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60729149": {
@@ -8529,7 +8540,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-17T16:00:30.662611"
     },
     "ZPROP-60726911": {
@@ -8570,7 +8581,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60726218": {
@@ -8611,7 +8622,7 @@
       "usd_m2_formatted": "USD 1.917/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60735229": {
@@ -8652,7 +8663,7 @@
       "usd_m2_formatted": "USD 1.203/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60734861": {
@@ -8693,7 +8704,7 @@
       "usd_m2_formatted": "USD 1.471/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60739353": {
@@ -8734,7 +8745,7 @@
       "usd_m2_formatted": "USD 1.417/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60738962": {
@@ -8775,7 +8786,7 @@
       "usd_m2_formatted": "USD 900/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60736718": {
@@ -8816,7 +8827,7 @@
       "usd_m2_formatted": "USD 1.445/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60748131": {
@@ -8857,7 +8868,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60747146": {
@@ -8898,7 +8909,7 @@
       "usd_m2_formatted": "USD 1.852/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60748373": {
@@ -8939,7 +8950,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752877": {
@@ -8980,7 +8991,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751426": {
@@ -9021,7 +9032,7 @@
       "usd_m2_formatted": "USD 1.636/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752184": {
@@ -9062,7 +9073,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60726567": {
@@ -9103,7 +9114,7 @@
       "usd_m2_formatted": "USD 1.580/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750583": {
@@ -9144,7 +9155,7 @@
       "usd_m2_formatted": "USD 1.981/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752993": {
@@ -9185,7 +9196,7 @@
       "usd_m2_formatted": "USD 1.650/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750993": {
@@ -9226,7 +9237,7 @@
       "usd_m2_formatted": "USD 1.551/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751738": {
@@ -9267,7 +9278,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60755365": {
@@ -9308,7 +9319,7 @@
       "usd_m2_formatted": "USD 1.086/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750316": {
@@ -9349,7 +9360,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60758308": {
@@ -9390,7 +9401,7 @@
       "usd_m2_formatted": "USD 808/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759495": {
@@ -9431,7 +9442,7 @@
       "usd_m2_formatted": "USD 1.714/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60757893": {
@@ -9472,7 +9483,7 @@
       "usd_m2_formatted": "USD 1.483/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60761035": {
@@ -9513,7 +9524,7 @@
       "usd_m2_formatted": "USD 1.562/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759571": {
@@ -9554,7 +9565,7 @@
       "usd_m2_formatted": "USD 1.356/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60782056": {
@@ -9595,7 +9606,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786057": {
@@ -9636,7 +9647,7 @@
       "usd_m2_formatted": "USD 1.386/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786054": {
@@ -9677,7 +9688,7 @@
       "usd_m2_formatted": "USD 1.568/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60785355": {
@@ -9718,7 +9729,7 @@
       "usd_m2_formatted": "USD 1.658/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60789930": {
@@ -9759,7 +9770,7 @@
       "usd_m2_formatted": "USD 1.446/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T16:00:28.077112"
     },
     "ZPROP-60792382": {
@@ -9800,7 +9811,7 @@
       "usd_m2_formatted": "USD 924/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791778": {
@@ -9841,7 +9852,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791307": {
@@ -9882,7 +9893,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60790885": {
@@ -9923,7 +9934,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792818": {
@@ -9964,7 +9975,7 @@
       "usd_m2_formatted": "USD 1.053/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794052": {
@@ -10005,7 +10016,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60795176": {
@@ -10046,7 +10057,7 @@
       "usd_m2_formatted": "USD 1.955/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792842": {
@@ -10087,7 +10098,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797569": {
@@ -10128,7 +10139,7 @@
       "usd_m2_formatted": "USD 948/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794633": {
@@ -10169,7 +10180,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797332": {
@@ -10210,7 +10221,7 @@
       "usd_m2_formatted": "USD 2.019/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60803321": {
@@ -10251,7 +10262,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60803820": {
@@ -10292,7 +10303,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T12:00:24.546335"
     },
     "ZPROP-60807128": {
@@ -10333,7 +10344,7 @@
       "usd_m2_formatted": "USD 1.672/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60806281": {
@@ -10374,7 +10385,7 @@
       "usd_m2_formatted": "USD 1.782/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805278": {
@@ -10415,7 +10426,7 @@
       "usd_m2_formatted": "USD 1.547/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805710": {
@@ -10456,7 +10467,7 @@
       "usd_m2_formatted": "USD 1.750/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60630472": {
@@ -10497,7 +10508,7 @@
       "usd_m2_formatted": "USD 1.979/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60812152": {
@@ -10507,7 +10518,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 99.000",
       "price_val": 99000,
       "currency": "USD",
@@ -10538,7 +10549,7 @@
       "usd_m2_formatted": "USD 1.375/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60812317": {
@@ -10548,7 +10559,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 92.000",
       "price_val": 92000,
       "currency": "USD",
@@ -10579,7 +10590,7 @@
       "usd_m2_formatted": "USD 1.840/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60813868": {
@@ -10589,7 +10600,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 93.000",
       "price_val": 93000,
       "currency": "USD",
@@ -10620,7 +10631,7 @@
       "usd_m2_formatted": "USD 1.388/m²",
       "benchmark_formatted": "USD 2.400/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60812574": {
@@ -10630,7 +10641,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 69.000",
       "price_val": 69000,
       "currency": "USD",
@@ -10661,7 +10672,7 @@
       "usd_m2_formatted": "USD 1.232/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60814821": {
@@ -10671,7 +10682,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 73.000",
       "price_val": 73000,
       "currency": "USD",
@@ -10702,7 +10713,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T12:00:21.756891"
     },
     "ZPROP-60814882": {
@@ -10712,7 +10723,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 73.000",
       "price_val": 73000,
       "currency": "USD",
@@ -10743,7 +10754,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816819": {
@@ -10753,7 +10764,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 71.000",
       "price_val": 71000,
       "currency": "USD",
@@ -10784,7 +10795,7 @@
       "usd_m2_formatted": "USD 1.420/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816783": {
@@ -10794,7 +10805,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 97.000",
       "price_val": 97000,
       "currency": "USD",
@@ -10825,7 +10836,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816790": {
@@ -10835,7 +10846,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 99.000",
       "price_val": 99000,
       "currency": "USD",
@@ -10866,7 +10877,7 @@
       "usd_m2_formatted": "USD 1.500/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60820248": {
@@ -10876,7 +10887,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 87.900",
       "price_val": 87900,
       "currency": "USD",
@@ -10907,7 +10918,7 @@
       "usd_m2_formatted": "USD 1.794/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-11-27T19:30:21.065114"
     }
   }
