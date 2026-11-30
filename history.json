@@ -7509,7 +7509,7 @@
       "barrio": "Villa Ortúzar"
     }
   },
-  "last_run": "2026-11-29T19:26:28.043149",
+  "last_run": "2026-11-30T12:00:12.068141",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8346,132 +8346,20 @@
       "median_price": 93000,
       "super_deals_count": 28,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T12:00:12.113438",
+      "total_properties": 60,
+      "new_today": 60,
+      "avg_usd_m2": 1495,
+      "min_price": 55000,
+      "median_price": 92500,
+      "super_deals_count": 27,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
-    "ZPROP-60320048": {
-      "id": "ZPROP-60320048",
-      "title": "Dueño directo vende. Apto credito. 48 m² en Palermo, apto profesional, con patio, jardín de invierno y amenities completos. Sobre Av. Córdoba, entre Medrano y Salguero. Un departamento que hoy funciona como 2 ambientes y se adapta a lo que necesites: tu casa, tu oficina, un consultorio o una inversión para renta. El departamento. 48 m² totales, 1er piso. Ambiente dividido: Dormitorio separado del living por una división, con salida a un patio propio. Algo poco común en la zona: luz, aire y un espacio exterior privado. Living luminoso, con ventilación natural, que da a un balcón cerrado tipo jardín de invierno con vista a la pileta. Sirve como oficina, escritorio o espacio de plantas. Cocina completa. Baño completo y toilette, ideal para recibir visitas, pacientes o clientes. Aire acondicionado frío/calor. Distribución flexible: puedes conservar la división actual o volver a la planta libre según el uso que le des. Amenities del edificio. Pileta. Gimnasio. Terraza con parrilla. sum. Laundry. Ubicación. A metros del subte, de varias líneas de colectivo y de Av. Corrientes, Av. Medrano y Av. Estado de Israel. Cerca del Sanatorio Güemes, la utn y la Universidad de Palermo, lo que asegura demanda constante para alquiler a estudiantes, profesionales de la salud y docentes. Ideal para. Vivienda propia. Oficina, consultorio o estudio profesional. Inversión para renta. Coordiná tu visita.",
-      "description": "Dueño directo vende. Apto credito. 48 m² en Palermo, apto profesional, con patio, jardín de invierno y amenities completos. Sobre Av. Córdoba, entre Medrano y Salguero. Un departamento que hoy funciona como 2 ambientes y se adapta a lo que necesites: tu casa, tu oficina, un consultorio o una inversión para renta. El departamento. 48 m² totales, 1er piso. Ambiente dividido: Dormitorio separado del living por una división, con salida a un patio propio. Algo poco común en la zona: luz, aire y un espacio exterior privado. Living luminoso, con ventilación natural, que da a un balcón cerrado tipo jardín de invierno con vista a la pileta. Sirve como oficina, escritorio o espacio de plantas. Cocina completa. Baño completo y toilette, ideal para recibir visitas, pacientes o clientes. Aire acondicionado frío/calor. Distribución flexible: puedes conservar la división actual o volver a la planta libre según el uso que le des. Amenities del edificio. Pileta. Gimnasio. Terraza con parrilla. sum. Laundry. Ubicación. A metros del subte, de varias líneas de colectivo y de Av. Corrientes, Av. Medrano y Av. Estado de Israel. Cerca del Sanatorio Güemes, la utn y la Universidad de Palermo, lo que asegura demanda constante para alquiler a estudiantes, profesionales de la salud y docentes. Ideal para. Vivienda propia. Oficina, consultorio o estudio profesional. Inversión para renta. Coordiná tu visita.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 100.000",
-      "price_val": 100000,
-      "currency": "USD",
-      "expenses_raw": "$ 230.000 Expensas",
-      "expenses_val": 230000,
-      "user_views": 21,
-      "features_raw": "48 m² tot. | 1 amb. | 1 baño",
-      "m2_tot": 48,
-      "m2_cub": null,
-      "ambientes": 1,
-      "dormitorios": null,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Palermo Viejo, Palermo",
-      "address": "Av. Córdoba 3767",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/32/00/48/360x266/2082678589.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclappa-dueno-vende-excelente-ambiente-dividido-apto-60320048.html",
-      "is_development": false,
-      "barrio": "Palermo",
-      "barrio_benchmark_m2": 3000,
-      "usd_m2": 2083,
-      "discount_pct": 30.6,
-      "opportunity_score": 64,
-      "user_views_formatted": "21",
-      "badge_text": "🔥 Super Oportunidad",
-      "badge_class": "badge-super",
-      "price_usd_formatted": "USD 100.000",
-      "usd_m2_formatted": "USD 2.083/m²",
-      "benchmark_formatted": "USD 3.000/m²",
-      "first_seen_date": "2026-11-16",
-      "days_ago": 13,
-      "last_synced": "2026-11-16T16:00:20.821408"
-    },
-    "ZPROP-60714480": {
-      "id": "ZPROP-60714480",
-      "title": "Departamento de 3 ambientes al frente, en un tercer piso por escalera. Es muy luminoso y tiene dos balcones sobre una calle arbolada. Living-comedor amplio con piso de parquet en espiga y aire acondicionado split, con salida a un balcón con vista a las copas de los árboles. Cocina independiente con mesada, bajo mesada, alacenas y calefón. Tiene lavadero cubierto con ventana y conexión para lavarropas. Dormitorio principal con placard, aire acondicionado y balcón propio al frente. Segundo dormitorio con ventana y ventilador de techo. Baño completo con bañadera y ventana. Pasillo distribuidor con placard de guardado. Pisos de parquet en todos los ambientes secos, buena ventilación y mucha luz natural. Ideal para vivienda familiar o inversión. Valdez Propiedades cucicba 7303En cumplimiento con las leyes que regulan el corretaje inmobiliario, todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del matriculado, cuyos datos se exhiben. Las medidas, superficies, expensas y antigüedad consignadas en la presente ficha pueden no ser exactas. Los datos definitivos son los que surgen del título de propiedad y de la documentación correspondiente. Ley 5115: excepto que en la descripción de la propiedad se indique lo contrario, el edificio puede no contar con rampa para personas con movilidad reducida, y no ser accesible para personas con discapacidad.",
-      "description": "Departamento de 3 ambientes al frente, en un tercer piso por escalera. Es muy luminoso y tiene dos balcones sobre una calle arbolada. Living-comedor amplio con piso de parquet en espiga y aire acondicionado split, con salida a un balcón con vista a las copas de los árboles. Cocina independiente con mesada, bajo mesada, alacenas y calefón. Tiene lavadero cubierto con ventana y conexión para lavarropas. Dormitorio principal con placard, aire acondicionado y balcón propio al frente. Segundo dormitorio con ventana y ventilador de techo. Baño completo con bañadera y ventana. Pasillo distribuidor con placard de guardado. Pisos de parquet en todos los ambientes secos, buena ventilación y mucha luz natural. Ideal para vivienda familiar o inversión. Valdez Propiedades cucicba 7303En cumplimiento con las leyes que regulan el corretaje inmobiliario, todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del matriculado, cuyos datos se exhiben. Las medidas, superficies, expensas y antigüedad consignadas en la presente ficha pueden no ser exactas. Los datos definitivos son los que surgen del título de propiedad y de la documentación correspondiente. Ley 5115: excepto que en la descripción de la propiedad se indique lo contrario, el edificio puede no contar con rampa para personas con movilidad reducida, y no ser accesible para personas con discapacidad.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 84.000",
-      "price_val": 84000,
-      "currency": "USD",
-      "expenses_raw": "$ 100.000 Expensas",
-      "expenses_val": 100000,
-      "user_views": 22,
-      "features_raw": "56 m² tot. | 3 amb. | 1 baño",
-      "m2_tot": 56,
-      "m2_cub": null,
-      "ambientes": 3,
-      "dormitorios": null,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Almagro, Capital Federal",
-      "address": "Quintino Bocayuva  300",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/71/44/80/360x266/2092562063.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-amb.-en-almagro-con-dos-balcones-60714480.html",
-      "is_development": false,
-      "barrio": "Almagro",
-      "barrio_benchmark_m2": 1850,
-      "usd_m2": 1500,
-      "discount_pct": 18.9,
-      "opportunity_score": 49,
-      "user_views_formatted": "22",
-      "badge_text": "💎 Gran Oportunidad",
-      "badge_class": "badge-great",
-      "price_usd_formatted": "USD 84.000",
-      "usd_m2_formatted": "USD 1.500/m²",
-      "benchmark_formatted": "USD 1.850/m²",
-      "first_seen_date": "2026-11-16",
-      "days_ago": 13,
-      "last_synced": "2026-11-16T16:00:20.821408"
-    },
-    "ZPROP-60717748": {
-      "id": "ZPROP-60717748",
-      "title": "Rojas al 300 – Caballito¡Listo para mudarte! Departamento de 59 m² ubicado en un primer piso contrafrente, ideal para quienes buscan comodidad y tranquilidad. Características destacadas: Baño, cocina y pisos a nuevo. Balcón y pequeño patio. Ubicación contrafrente, ideal para disfrutar de mayor tranquilidad. Expensas: $260. 000. Una excelente oportunidad para vivir o invertir en uno de los barrios más buscados de Buenos Aires. ¡Consultanos para más información y coordiná tu visita!",
-      "description": "Rojas al 300 – Caballito¡Listo para mudarte! Departamento de 59 m² ubicado en un primer piso contrafrente, ideal para quienes buscan comodidad y tranquilidad. Características destacadas: Baño, cocina y pisos a nuevo. Balcón y pequeño patio. Ubicación contrafrente, ideal para disfrutar de mayor tranquilidad. Expensas: $260. 000. Una excelente oportunidad para vivir o invertir en uno de los barrios más buscados de Buenos Aires. ¡Consultanos para más información y coordiná tu visita!",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 108.000",
-      "price_val": 108000,
-      "currency": "USD",
-      "expenses_raw": "$ 260.000 Expensas",
-      "expenses_val": 260000,
-      "user_views": 55,
-      "features_raw": "59 m² tot. | 2 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 59,
-      "m2_cub": null,
-      "ambientes": 2,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Caballito, Capital Federal",
-      "address": "Rojas al 300",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/71/77/48/360x266/2092645277.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-oportunidad-en-caballito!-59-m-sup2--con-balcon-y-60717748.html",
-      "is_development": false,
-      "barrio": "Caballito",
-      "barrio_benchmark_m2": 2150,
-      "usd_m2": 1831,
-      "discount_pct": 14.8,
-      "opportunity_score": 39,
-      "user_views_formatted": "55",
-      "badge_text": "🏷️ Buen Precio",
-      "badge_class": "badge-good",
-      "price_usd_formatted": "USD 108.000",
-      "usd_m2_formatted": "USD 1.831/m²",
-      "benchmark_formatted": "USD 2.150/m²",
-      "first_seen_date": "2026-11-16",
-      "days_ago": 13,
-      "last_synced": "2026-11-16T16:00:20.821408"
-    },
     "ZPROP-60728993": {
       "id": "ZPROP-60728993",
       "title": "[mchbroker-2183] Planta baja con patio, canchero, living comedor con pisos flotantes, dormitorio de buen tamaño 4 x 3. 5, baño mejorado completo, cocina refaccionada con lavadero incorporado, escritorio, patio con pisos damero, aire acondicionado frio calor grande, agua caliente central, el patio es de 17 m2, 2 encargados con alta carga horaria y tambien 4 hs sabados y domingos. Superficie total 52 m2, cubiertos 36 m2 muy bien distribuidos. Las medidas son aprox. Y orientativas. Las medidas exactas surgirían del titulo de propiedad. Cucicba 6419 | Mónica Chiaramonte. Servicios: Agua Corriente, Electricidad, Gas, Pavimento",
@@ -8510,7 +8398,7 @@
       "usd_m2_formatted": "USD 1.537/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60729149": {
@@ -8551,7 +8439,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-17T16:00:30.662611"
     },
     "ZPROP-60726911": {
@@ -8592,7 +8480,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60726218": {
@@ -8633,7 +8521,7 @@
       "usd_m2_formatted": "USD 1.917/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-17",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-17T19:30:19.912271"
     },
     "ZPROP-60735229": {
@@ -8674,7 +8562,7 @@
       "usd_m2_formatted": "USD 1.203/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60734861": {
@@ -8715,7 +8603,7 @@
       "usd_m2_formatted": "USD 1.471/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60739353": {
@@ -8756,7 +8644,7 @@
       "usd_m2_formatted": "USD 1.417/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60738962": {
@@ -8797,7 +8685,7 @@
       "usd_m2_formatted": "USD 900/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60736718": {
@@ -8838,7 +8726,7 @@
       "usd_m2_formatted": "USD 1.445/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-18",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-18T16:00:26.542270"
     },
     "ZPROP-60748131": {
@@ -8879,7 +8767,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60747146": {
@@ -8920,7 +8808,7 @@
       "usd_m2_formatted": "USD 1.852/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60748373": {
@@ -8961,7 +8849,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752877": {
@@ -9002,7 +8890,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751426": {
@@ -9043,7 +8931,7 @@
       "usd_m2_formatted": "USD 1.636/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752184": {
@@ -9084,7 +8972,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60726567": {
@@ -9125,7 +9013,7 @@
       "usd_m2_formatted": "USD 1.580/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750583": {
@@ -9166,7 +9054,7 @@
       "usd_m2_formatted": "USD 1.981/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752993": {
@@ -9207,7 +9095,7 @@
       "usd_m2_formatted": "USD 1.650/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750993": {
@@ -9248,7 +9136,7 @@
       "usd_m2_formatted": "USD 1.551/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751738": {
@@ -9289,7 +9177,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60755365": {
@@ -9330,7 +9218,7 @@
       "usd_m2_formatted": "USD 1.086/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750316": {
@@ -9371,7 +9259,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60758308": {
@@ -9412,7 +9300,7 @@
       "usd_m2_formatted": "USD 808/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759495": {
@@ -9453,7 +9341,7 @@
       "usd_m2_formatted": "USD 1.714/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60757893": {
@@ -9494,7 +9382,7 @@
       "usd_m2_formatted": "USD 1.483/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60761035": {
@@ -9535,7 +9423,7 @@
       "usd_m2_formatted": "USD 1.562/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759571": {
@@ -9576,7 +9464,7 @@
       "usd_m2_formatted": "USD 1.356/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60782056": {
@@ -9617,7 +9505,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786057": {
@@ -9658,7 +9546,7 @@
       "usd_m2_formatted": "USD 1.386/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786054": {
@@ -9699,7 +9587,7 @@
       "usd_m2_formatted": "USD 1.568/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60785355": {
@@ -9740,7 +9628,7 @@
       "usd_m2_formatted": "USD 1.658/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60789930": {
@@ -9781,7 +9669,7 @@
       "usd_m2_formatted": "USD 1.446/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T16:00:28.077112"
     },
     "ZPROP-60792382": {
@@ -9822,7 +9710,7 @@
       "usd_m2_formatted": "USD 924/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791778": {
@@ -9863,7 +9751,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791307": {
@@ -9904,7 +9792,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60790885": {
@@ -9945,7 +9833,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792818": {
@@ -9986,7 +9874,7 @@
       "usd_m2_formatted": "USD 1.053/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794052": {
@@ -10027,7 +9915,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60795176": {
@@ -10068,7 +9956,7 @@
       "usd_m2_formatted": "USD 1.955/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792842": {
@@ -10109,7 +9997,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797569": {
@@ -10150,7 +10038,7 @@
       "usd_m2_formatted": "USD 948/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794633": {
@@ -10191,7 +10079,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797332": {
@@ -10232,7 +10120,7 @@
       "usd_m2_formatted": "USD 2.019/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60803321": {
@@ -10273,7 +10161,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60803820": {
@@ -10314,7 +10202,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T12:00:24.546335"
     },
     "ZPROP-60807128": {
@@ -10355,7 +10243,7 @@
       "usd_m2_formatted": "USD 1.672/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60806281": {
@@ -10396,7 +10284,7 @@
       "usd_m2_formatted": "USD 1.782/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805278": {
@@ -10437,7 +10325,7 @@
       "usd_m2_formatted": "USD 1.547/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805710": {
@@ -10478,7 +10366,7 @@
       "usd_m2_formatted": "USD 1.750/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60630472": {
@@ -10519,7 +10407,7 @@
       "usd_m2_formatted": "USD 1.979/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 3,
+      "days_ago": 4,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60812152": {
@@ -10560,7 +10448,7 @@
       "usd_m2_formatted": "USD 1.375/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60812317": {
@@ -10601,7 +10489,7 @@
       "usd_m2_formatted": "USD 1.840/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60813868": {
@@ -10642,7 +10530,7 @@
       "usd_m2_formatted": "USD 1.388/m²",
       "benchmark_formatted": "USD 2.400/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60812574": {
@@ -10683,7 +10571,7 @@
       "usd_m2_formatted": "USD 1.232/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60814821": {
@@ -10724,7 +10612,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T12:00:21.756891"
     },
     "ZPROP-60814882": {
@@ -10765,7 +10653,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816819": {
@@ -10806,7 +10694,7 @@
       "usd_m2_formatted": "USD 1.420/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816783": {
@@ -10847,7 +10735,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816790": {
@@ -10888,7 +10776,7 @@
       "usd_m2_formatted": "USD 1.500/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60820248": {
@@ -10929,7 +10817,7 @@
       "usd_m2_formatted": "USD 1.794/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 2,
+      "days_ago": 3,
       "last_synced": "2026-11-27T19:30:21.065114"
     }
   }
