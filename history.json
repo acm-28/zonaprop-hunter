@@ -7547,9 +7547,14 @@
       "first_seen": "2026-12-01",
       "last_price": 94000,
       "barrio": "Caballito"
+    },
+    "ZPROP-60854763": {
+      "first_seen": "2026-12-01",
+      "last_price": 99900,
+      "barrio": "Palermo"
     }
   },
-  "last_run": "2026-12-01T16:00:26.487631",
+  "last_run": "2026-12-01T19:30:33.308822",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8400,13 +8405,13 @@
     },
     {
       "date": "2026-12-01",
-      "timestamp": "2026-12-01T16:00:26.531353",
-      "total_properties": 64,
-      "new_today": 64,
-      "avg_usd_m2": 1480,
+      "timestamp": "2026-12-01T19:30:33.512281",
+      "total_properties": 65,
+      "new_today": 65,
+      "avg_usd_m2": 1488,
       "min_price": 55000,
       "median_price": 90000,
-      "super_deals_count": 28,
+      "super_deals_count": 29,
       "top_neighborhoods": []
     }
   ],
@@ -10992,7 +10997,7 @@
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-01",
       "days_ago": 0,
-      "last_synced": "2026-12-01T16:00:26.487631"
+      "last_synced": "2026-12-01T19:30:33.308822"
     },
     "ZPROP-60847625": {
       "id": "ZPROP-60847625",
@@ -11033,7 +11038,48 @@
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-01",
       "days_ago": 0,
-      "last_synced": "2026-12-01T16:00:26.487631"
+      "last_synced": "2026-12-01T19:30:33.308822"
+    },
+    "ZPROP-60854763": {
+      "id": "ZPROP-60854763",
+      "title": "Excelente oportunidad, departamento de 3 ambientes reciclados todos los pisos, baño y cocina. Posee living comedor con ventanal, estufa y aire acondicionado, pasillo de distribución a dormitorios con placard, baño completo, dormitorio principal con aire acondicionado y estufa, segundo dormitorio. Cocina independiente con salida a un patio. Edificio de estilo antiguo, la unidad se encuentra en planta baja. Ubicado en la calle Guemes cercano al Shopping Alto Palermo, plaza Guadalupe y Av santa Fe. Zona de gran valor con múltiples negocios de cercanía, medios de transporte y subte D. Visitas y consultas al Ver datos 97",
+      "description": "Excelente oportunidad, departamento de 3 ambientes reciclados todos los pisos, baño y cocina. Posee living comedor con ventanal, estufa y aire acondicionado, pasillo de distribución a dormitorios con placard, baño completo, dormitorio principal con aire acondicionado y estufa, segundo dormitorio. Cocina independiente con salida a un patio. Edificio de estilo antiguo, la unidad se encuentra en planta baja. Ubicado en la calle Guemes cercano al Shopping Alto Palermo, plaza Guadalupe y Av santa Fe. Zona de gran valor con múltiples negocios de cercanía, medios de transporte y subte D. Visitas y consultas al Ver datos 97",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 99.900",
+      "price_val": 99900,
+      "currency": "USD",
+      "expenses_raw": "$ 30.000 Expensas",
+      "expenses_val": 30000,
+      "user_views": 65,
+      "features_raw": "51 m² tot. | 3 amb. | 2 dorm. | 1 baño",
+      "m2_tot": 51,
+      "m2_cub": null,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Palermo, Capital Federal",
+      "address": "Guemes 3600",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/85/47/63/360x266/2096047759.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-pb-reciclado!-3amb-bajas-expensas-guemes-al-3600-60854763.html",
+      "is_development": false,
+      "barrio": "Palermo",
+      "barrio_benchmark_m2": 3000,
+      "usd_m2": 1959,
+      "discount_pct": 34.7,
+      "opportunity_score": 70,
+      "user_views_formatted": "65",
+      "badge_text": "🔥 Super Oportunidad",
+      "badge_class": "badge-super",
+      "price_usd_formatted": "USD 99.900",
+      "usd_m2_formatted": "USD 1.959/m²",
+      "benchmark_formatted": "USD 3.000/m²",
+      "first_seen_date": "2026-12-01",
+      "days_ago": 0,
+      "last_synced": "2026-12-01T19:30:33.308822"
     }
   }
 }
