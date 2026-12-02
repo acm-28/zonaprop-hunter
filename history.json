@@ -7552,9 +7552,24 @@
       "first_seen": "2026-12-01",
       "last_price": 99900,
       "barrio": "Palermo"
+    },
+    "ZPROP-60858047": {
+      "first_seen": "2026-12-02",
+      "last_price": 80000,
+      "barrio": "Retiro"
+    },
+    "ZPROP-60858261": {
+      "first_seen": "2026-12-02",
+      "last_price": 106000,
+      "barrio": "Palermo"
+    },
+    "ZPROP-60858216": {
+      "first_seen": "2026-12-02",
+      "last_price": 108000,
+      "barrio": "Caballito"
     }
   },
-  "last_run": "2026-12-01T19:30:33.308822",
+  "last_run": "2026-12-02T12:00:19.998136",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8413,214 +8428,20 @@
       "median_price": 90000,
       "super_deals_count": 29,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": "2026-12-02T12:00:20.042436",
+      "total_properties": 63,
+      "new_today": 63,
+      "avg_usd_m2": 1507,
+      "min_price": 55000,
+      "median_price": 92000,
+      "super_deals_count": 28,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
-    "ZPROP-60735229": {
-      "id": "ZPROP-60735229",
-      "title": "En el edifico emblemático Casa Colectiva Valentín Alsina de Parque Patricios, se encuentra este hermoso departamento de 3 ambientes reciclado, muy bien conservado, con reformas en su instalación de gas y también en la electricidad. El departamento se encuentra en el primer piso por escalera. Al ingresar al mismo nos encontramos con la puerta de madera original en excelente estado que nos lleva a un amplio hall de distribución hacia todos los ambientes, con capacidad para una pequeña mesa y usarlo como comedor diario o bien como escritorio o biblioteca. La cocina tiene alacenas y bajo mesada modernos y con bastante espacio de guardado con salida al exterior. Tiene un baño completo con bañadera y conexión para lavarropas con ventanal con salida al exterior. 2 habitaciones con placares y pisos de madera originales plastificados. Living amplio. Todos los ambientes incluidos el baño, tienen ventanales que permiten el ingreso de luz natural y las puertas de madera originales bien cuidadas. Posee un split de aire acondicionado. El edifico fue declarado sitio de interés cultural, testimonio vivo de la memoria ciudadana. Posee dos grandes patios internos, sistema de cámaras de seguridad, llaves eléctricas y portero eléctrico modernizados. Excelente estado general, muy tranquilo sobre una de las Avenidas mas lindas de la zona, frente a la plaza Parque de los Patricios. Zona gastronómica y comercial. Colectivos: 6, 9, 23, 25, 28, 31, 32, 50, 65, 75, 91, 97, 101, 115, 118, 128, 133, 134, 143, 150, 164, 188Subtes (Metro): parque patricios (Línea H) Vamos a verlo? David Spanier - Mat. Cucicba Nª1878 - Arie Wajnsztok cmcpsi 6569Las medidas, superficies consignadas en la presente descripción son aproximadas, a solo título orientativo y no son vinculantes. Las medidas y superficies reales surgen del Título respectivo.",
-      "description": "En el edifico emblemático Casa Colectiva Valentín Alsina de Parque Patricios, se encuentra este hermoso departamento de 3 ambientes reciclado, muy bien conservado, con reformas en su instalación de gas y también en la electricidad. El departamento se encuentra en el primer piso por escalera. Al ingresar al mismo nos encontramos con la puerta de madera original en excelente estado que nos lleva a un amplio hall de distribución hacia todos los ambientes, con capacidad para una pequeña mesa y usarlo como comedor diario o bien como escritorio o biblioteca. La cocina tiene alacenas y bajo mesada modernos y con bastante espacio de guardado con salida al exterior. Tiene un baño completo con bañadera y conexión para lavarropas con ventanal con salida al exterior. 2 habitaciones con placares y pisos de madera originales plastificados. Living amplio. Todos los ambientes incluidos el baño, tienen ventanales que permiten el ingreso de luz natural y las puertas de madera originales bien cuidadas. Posee un split de aire acondicionado. El edifico fue declarado sitio de interés cultural, testimonio vivo de la memoria ciudadana. Posee dos grandes patios internos, sistema de cámaras de seguridad, llaves eléctricas y portero eléctrico modernizados. Excelente estado general, muy tranquilo sobre una de las Avenidas mas lindas de la zona, frente a la plaza Parque de los Patricios. Zona gastronómica y comercial. Colectivos: 6, 9, 23, 25, 28, 31, 32, 50, 65, 75, 91, 97, 101, 115, 118, 128, 133, 134, 143, 150, 164, 188Subtes (Metro): parque patricios (Línea H) Vamos a verlo? David Spanier - Mat. Cucicba Nª1878 - Arie Wajnsztok cmcpsi 6569Las medidas, superficies consignadas en la presente descripción son aproximadas, a solo título orientativo y no son vinculantes. Las medidas y superficies reales surgen del Título respectivo.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 95.000",
-      "price_val": 95000,
-      "currency": "USD",
-      "expenses_raw": "$ 150.000 Expensas",
-      "expenses_val": 150000,
-      "user_views": 32,
-      "features_raw": "79 m² tot. | 3 amb. | 2 dorm. | 1 baño",
-      "m2_tot": 79,
-      "m2_cub": null,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Parque Patricios, Capital Federal",
-      "address": "Avenida Caseros al 3100 Entre 24 de Noviembre  y Gral Urquiza.",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/73/52/29/360x266/2093094327.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-edificio-historico-p.-patricios-tres-amb-60735229.html",
-      "is_development": false,
-      "barrio": "Parque Patricios",
-      "barrio_benchmark_m2": 1550,
-      "usd_m2": 1203,
-      "discount_pct": 22.4,
-      "opportunity_score": 49,
-      "user_views_formatted": "32",
-      "badge_text": "💎 Gran Oportunidad",
-      "badge_class": "badge-great",
-      "price_usd_formatted": "USD 95.000",
-      "usd_m2_formatted": "USD 1.203/m²",
-      "benchmark_formatted": "USD 1.550/m²",
-      "first_seen_date": "2026-11-18",
-      "days_ago": 13,
-      "last_synced": "2026-11-18T16:00:26.542270"
-    },
-    "ZPROP-60734861": {
-      "id": "ZPROP-60734861",
-      "title": "Departamento de 2 ambientes en venta ubicado al frente en Parque Chacabuco. La unidad cuenta con 36 m² de superficie construida y 51 m² de superficie total. Presenta un cómodo dormitorio, 1 baño completo, cocina y comedor integrado que conecta directamente con un amplio balcón aterrazado con una parte cerrada y otra abierta ideal para aprovechar al máximo la ventilación y la gran luminosidad de todos los espacios. El edificio cuenta con ascensor y tiene 40 años de antigüedad. El departamento está emplazado en una zona residencial muy tranquila y de excelente conectividad. A pocas cuadras se encuentran diversos comercios, supermercados, paradas de colectivo facilitando el traslado diario.",
-      "description": "Departamento de 2 ambientes en venta ubicado al frente en Parque Chacabuco. La unidad cuenta con 36 m² de superficie construida y 51 m² de superficie total. Presenta un cómodo dormitorio, 1 baño completo, cocina y comedor integrado que conecta directamente con un amplio balcón aterrazado con una parte cerrada y otra abierta ideal para aprovechar al máximo la ventilación y la gran luminosidad de todos los espacios. El edificio cuenta con ascensor y tiene 40 años de antigüedad. El departamento está emplazado en una zona residencial muy tranquila y de excelente conectividad. A pocas cuadras se encuentran diversos comercios, supermercados, paradas de colectivo facilitando el traslado diario.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 75.000",
-      "price_val": 75000,
-      "currency": "USD",
-      "expenses_raw": "$ 120.000 Expensas",
-      "expenses_val": 120000,
-      "user_views": 32,
-      "features_raw": "51 m² tot. | 1 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 51,
-      "m2_cub": null,
-      "ambientes": 1,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Parque Chacabuco, Capital Federal",
-      "address": "Avenida Vernet 111",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/73/48/61/360x266/2093086382.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-un-8-piso-al-frente-todo-luz-y-vista-60734861.html",
-      "is_development": false,
-      "barrio": "Parque Chacabuco",
-      "barrio_benchmark_m2": 1750,
-      "usd_m2": 1471,
-      "discount_pct": 15.9,
-      "opportunity_score": 48,
-      "user_views_formatted": "32",
-      "badge_text": "🏷️ Buen Precio",
-      "badge_class": "badge-good",
-      "price_usd_formatted": "USD 75.000",
-      "usd_m2_formatted": "USD 1.471/m²",
-      "benchmark_formatted": "USD 1.750/m²",
-      "first_seen_date": "2026-11-18",
-      "days_ago": 13,
-      "last_synced": "2026-11-18T16:00:26.542270"
-    },
-    "ZPROP-60739353": {
-      "id": "ZPROP-60739353",
-      "title": "Venta de nuda propiedad! Venta de nuda propiedad de departamento de 2 ambientes con balcón terraza en Recoleta. French al 2600 y Anchorena. Piso alto, vista panorámica a la ciudad, Todo luz y Sol. 45 m2 cubiertos, 60 m2 totales. Actualmente se encuentra con un usufructo gratuito y vitaliacio. Solo se vende la nuda propiedad. Ideal inversión a futuro. Optima ubicación y unidad. Balcón terraza en esquina. Cocina independiente y baño completo. Comercializa lider propiedades. - comerxintel(lps-lps-89)",
-      "description": "Venta de nuda propiedad! Venta de nuda propiedad de departamento de 2 ambientes con balcón terraza en Recoleta. French al 2600 y Anchorena. Piso alto, vista panorámica a la ciudad, Todo luz y Sol. 45 m2 cubiertos, 60 m2 totales. Actualmente se encuentra con un usufructo gratuito y vitaliacio. Solo se vende la nuda propiedad. Ideal inversión a futuro. Optima ubicación y unidad. Balcón terraza en esquina. Cocina independiente y baño completo. Comercializa lider propiedades. - comerxintel(lps-lps-89)",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 85.000",
-      "price_val": 85000,
-      "currency": "USD",
-      "expenses_raw": "",
-      "expenses_val": null,
-      "user_views": 55,
-      "features_raw": "60 m² tot. | 2 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 60,
-      "m2_cub": null,
-      "ambientes": 2,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Recoleta, Capital Federal",
-      "address": "French 2600",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/73/93/53/360x266/2093193655.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-nuda-propiedad-2-ambientes-recoleta-60739353.html",
-      "is_development": false,
-      "barrio": "Recoleta",
-      "barrio_benchmark_m2": 2600,
-      "usd_m2": 1417,
-      "discount_pct": 45.5,
-      "opportunity_score": 82,
-      "user_views_formatted": "55",
-      "badge_text": "🔥 Super Oportunidad",
-      "badge_class": "badge-super",
-      "price_usd_formatted": "USD 85.000",
-      "usd_m2_formatted": "USD 1.417/m²",
-      "benchmark_formatted": "USD 2.600/m²",
-      "first_seen_date": "2026-11-18",
-      "days_ago": 13,
-      "last_synced": "2026-11-18T16:00:26.542270"
-    },
-    "ZPROP-60738962": {
-      "id": "ZPROP-60738962",
-      "title": "Venta 2 ambientes con gran patio | 110, 58 M² totales | villa urquiza*Las primeras imagenes con ilustrativas generadas con ia*monroe 4900 | excelente ubicación Y gran potencial para refaccionarsalguero Propiedades ofrece en venta un departamento de 2 ambientes con amplio patio, con parrilla ubicado sobre la calle Monroe, en el corazón de Villa Urquiza. La propiedad cuenta con 110, 58 m² totales según escritura y se destaca por sus espacios exteriores, su distribución y su gran potencial para refaccionar y adaptar a diferentes necesidades. Distribución y característicasAl ingresar encontramos un living comedor de cómoda distribución. A la derecha se encuentra la cocina independiente. Tanto el living comedor como la cocina y el dormitorio tienen salida hacia un espacio cerrado tipo quincho, de distribución alargada y con amplios ventanales, que conecta los ambientes con el sector exterior de la propiedad. Este espacio ofrece diferentes posibilidades de aprovechamiento y renovación, permitiendo proyectar una nueva distribución que potencie el ingreso de luz natural. La unidad cuenta además con un baño completo. Uno de los principales atractivos es su amplio patio, un espacio con gran potencial para disfrutar al aire libre y desarrollar un proyecto de renovación que integre los ambientes interiores con el exterior. Superficies según escrituraSuperficie cubierta: 40, 11 m². Superficie semicubierta: 8, 32 m². Superficie descubierta: 62, 15 m². Superficie total: 110, 58 m². La propiedad presenta una construcción cerrada con ventanales dentro de la superficie originalmente declarada como descubierta. Ubicación | Villa UrquizaUbicado sobre la calle Monroe, en una zona de gran actividad comercial y excelente conectividad. A pocas cuadras de la estación Juan Manuel de Rosas de la Línea B de subte y de la estación Villa Urquiza del Ferrocarril Mitre. Su cercanía al centro comercial y al polo gastronómico de Villa Urquiza permite disfrutar de una amplia variedad de comercios, restaurantes, cafeterías y servicios, además de múltiples opciones de transporte público. Una oportunidad para renovar y revalorizarUna propiedad ideal para quienes buscan un departamento con gran superficie exterior y posibilidades de transformación. Su amplio patio, la construcción tipo quincho y su excelente ubicación ofrecen una oportunidad para desarrollar un proyecto de refacción y crear espacios adaptados a un estilo de vida actual. salguero propiedadescontactanos para coordinar una visita y conocer todo el potencial de esta propiedad. Claudia Garcia mn 6429+54 9 11 Ver datosSe deja constancia que las características, medidas, superficies y expensas consignadas son aproximadas, sujetas a verificación y/o ajuste. El precio del inmueble puede ser modificado sin previo aviso. Las fotos son de carácter no contractual. Comercializa: Salguero Propiedades. Corredora inmobiliaria responsable: Vanesa Ibarra – Mat. Cpi 5619.",
-      "description": "Venta 2 ambientes con gran patio | 110, 58 M² totales | villa urquiza*Las primeras imagenes con ilustrativas generadas con ia*monroe 4900 | excelente ubicación Y gran potencial para refaccionarsalguero Propiedades ofrece en venta un departamento de 2 ambientes con amplio patio, con parrilla ubicado sobre la calle Monroe, en el corazón de Villa Urquiza. La propiedad cuenta con 110, 58 m² totales según escritura y se destaca por sus espacios exteriores, su distribución y su gran potencial para refaccionar y adaptar a diferentes necesidades. Distribución y característicasAl ingresar encontramos un living comedor de cómoda distribución. A la derecha se encuentra la cocina independiente. Tanto el living comedor como la cocina y el dormitorio tienen salida hacia un espacio cerrado tipo quincho, de distribución alargada y con amplios ventanales, que conecta los ambientes con el sector exterior de la propiedad. Este espacio ofrece diferentes posibilidades de aprovechamiento y renovación, permitiendo proyectar una nueva distribución que potencie el ingreso de luz natural. La unidad cuenta además con un baño completo. Uno de los principales atractivos es su amplio patio, un espacio con gran potencial para disfrutar al aire libre y desarrollar un proyecto de renovación que integre los ambientes interiores con el exterior. Superficies según escrituraSuperficie cubierta: 40, 11 m². Superficie semicubierta: 8, 32 m². Superficie descubierta: 62, 15 m². Superficie total: 110, 58 m². La propiedad presenta una construcción cerrada con ventanales dentro de la superficie originalmente declarada como descubierta. Ubicación | Villa UrquizaUbicado sobre la calle Monroe, en una zona de gran actividad comercial y excelente conectividad. A pocas cuadras de la estación Juan Manuel de Rosas de la Línea B de subte y de la estación Villa Urquiza del Ferrocarril Mitre. Su cercanía al centro comercial y al polo gastronómico de Villa Urquiza permite disfrutar de una amplia variedad de comercios, restaurantes, cafeterías y servicios, además de múltiples opciones de transporte público. Una oportunidad para renovar y revalorizarUna propiedad ideal para quienes buscan un departamento con gran superficie exterior y posibilidades de transformación. Su amplio patio, la construcción tipo quincho y su excelente ubicación ofrecen una oportunidad para desarrollar un proyecto de refacción y crear espacios adaptados a un estilo de vida actual. salguero propiedadescontactanos para coordinar una visita y conocer todo el potencial de esta propiedad. Claudia Garcia mn 6429+54 9 11 Ver datosSe deja constancia que las características, medidas, superficies y expensas consignadas son aproximadas, sujetas a verificación y/o ajuste. El precio del inmueble puede ser modificado sin previo aviso. Las fotos son de carácter no contractual. Comercializa: Salguero Propiedades. Corredora inmobiliaria responsable: Vanesa Ibarra – Mat. Cpi 5619.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 99.000",
-      "price_val": 99000,
-      "currency": "USD",
-      "expenses_raw": "$ 285.000 Expensas",
-      "expenses_val": 285000,
-      "user_views": 48,
-      "features_raw": "110 m² tot. | 2 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 110,
-      "m2_cub": null,
-      "ambientes": 2,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Villa Urquiza, Capital Federal",
-      "address": "Monroe  al 4900",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/73/89/62/360x266/2093184446.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-villa-urquiza-con-gran-patio-y-60738962.html",
-      "is_development": false,
-      "barrio": "Villa Urquiza",
-      "barrio_benchmark_m2": 2350,
-      "usd_m2": 900,
-      "discount_pct": 61.7,
-      "opportunity_score": 76,
-      "user_views_formatted": "48",
-      "badge_text": "🔥 Super Oportunidad",
-      "badge_class": "badge-super",
-      "price_usd_formatted": "USD 99.000",
-      "usd_m2_formatted": "USD 900/m²",
-      "benchmark_formatted": "USD 2.350/m²",
-      "first_seen_date": "2026-11-18",
-      "days_ago": 13,
-      "last_synced": "2026-11-18T16:00:26.542270"
-    },
-    "ZPROP-60736718": {
-      "id": "ZPROP-60736718",
-      "title": "¡depto tipo ph en venta, en villa crespo. A refaccionar! Excelente oportunidad, ideal inversor, amplia posibilidad de mejoras Y refacciones, semipiso, primer piso por escalera, doble entrada, living comedor en esquina, comodo dormitorio principal con salida al balcon, baño completo Y 2 placares, segundo dormitorio, amplia cocina con espacio para un pequeño comedor diario. Pisos en parquet en dormitorios Y ceramica en living comedor. Agua caliente por calefon, super luminoso. En inmejorable ubicacion A 1 cuadra de av corrientes ( subte linea B), A una cuadra de av juan B justo ( metrobus), Y proximo A la av cordoda Y av scalabrini ortiz. \"Se deja constancia que los m2 indicados son aproximados, al igual que las medidas parciales de los ambientes, y el valor consignado de expensas mensuales está sujeto a verificación y/o ajustes. Fotos de carácter no contractual. \" xintel(ber-ber-Ver datos)",
-      "description": "¡depto tipo ph en venta, en villa crespo. A refaccionar! Excelente oportunidad, ideal inversor, amplia posibilidad de mejoras Y refacciones, semipiso, primer piso por escalera, doble entrada, living comedor en esquina, comodo dormitorio principal con salida al balcon, baño completo Y 2 placares, segundo dormitorio, amplia cocina con espacio para un pequeño comedor diario. Pisos en parquet en dormitorios Y ceramica en living comedor. Agua caliente por calefon, super luminoso. En inmejorable ubicacion A 1 cuadra de av corrientes ( subte linea B), A una cuadra de av juan B justo ( metrobus), Y proximo A la av cordoda Y av scalabrini ortiz. \"Se deja constancia que los m2 indicados son aproximados, al igual que las medidas parciales de los ambientes, y el valor consignado de expensas mensuales está sujeto a verificación y/o ajustes. Fotos de carácter no contractual. \" xintel(ber-ber-Ver datos)",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 79.500",
-      "price_val": 79500,
-      "currency": "USD",
-      "expenses_raw": "$ 101.000 Expensas",
-      "expenses_val": 101000,
-      "user_views": 46,
-      "features_raw": "55 m² tot. | 3 amb. | 2 dorm. | 1 baño",
-      "m2_tot": 55,
-      "m2_cub": null,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Villa Crespo, Capital Federal",
-      "address": "VERA 1006. Entre Esquina y Thames",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/73/67/18/360x266/2093130708.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-oportunidad-ideal-inversor-a-refaccionar.-60736718.html",
-      "is_development": false,
-      "barrio": "Villa Crespo",
-      "barrio_benchmark_m2": 2100,
-      "usd_m2": 1445,
-      "discount_pct": 31.2,
-      "opportunity_score": 68,
-      "user_views_formatted": "46",
-      "badge_text": "🔥 Super Oportunidad",
-      "badge_class": "badge-super",
-      "price_usd_formatted": "USD 79.500",
-      "usd_m2_formatted": "USD 1.445/m²",
-      "benchmark_formatted": "USD 2.100/m²",
-      "first_seen_date": "2026-11-18",
-      "days_ago": 13,
-      "last_synced": "2026-11-18T16:00:26.542270"
-    },
     "ZPROP-60748131": {
       "id": "ZPROP-60748131",
       "title": "Departamento 3 ambientes en venta palermo soho buenos aires - apto créditodepartamento de 3 ambientes ubicado en el primer piso de un edificio de 3 pisos sobre la calle Malabia, en el corazón de Palermo Soho. La propiedad cuenta con 62 m² de superficie cubierta y presenta un estado muy bueno, conservando características originales de su construcción de 1950. distribución Y característicasla distribución incluye dos amplias habitaciones, living comedor, cocina independiente, baño completo y lavadero aparte. Todos los ambientes mantienen el parquet original en excelente estado, lo que le confiere carácter y calidez al espacio. El acceso por escalera en primer piso facilita la circulación y el ingreso a la propiedad. ubicación estratégicael departamento se encuentra en una de las zonas con mayor dinamismo de la ciudad. Ubicado a pasos de Avenida Santa Fe, Plaza Armenia y Avenida Córdoba, la propiedad está rodeada de una variada propuesta gastronómica y comercial. Cuenta con múltiples líneas de transporte público disponibles y acceso inmediato a todos los servicios y comercios de la zona. servicios E infraestructura• Electricidad• Gas• Desagüe cloacalLa propiedad dispone de servicios básicos completos que garantizan funcionalidad y comodidad. Su ubicación en primer piso resulta ideal para quienes buscan una vivienda en una de las áreas más consolidadas y con mayor crecimiento de la ciudad, combinando accesibilidad con la esencia de Palermo Soho. Llámanos para coordinar una visita! Los agentes inmobiliarios que participan en la presente publicación no se encuentran habilitados para ejercer actos de corretaje inmobiliario por cuenta propia. La intermediación inmobiliaria está a cargo del corredor público matriculado que corresponda según la jurisdicción de la operación. Corredores matriculados de iron nexo: Gimena Guido – cucicba Matrícula N. º 9619 (caba). Fernando Villafañe – cmcplm Matrícula N. º 1168 (Provincia de Buenos Aires). Los agentes inmobiliarios que participan en la presente publicación no se encuentran habilitados para ejercer actos de corretaje inmobiliario por cuenta propia. La intermediación inmobiliaria está a cargo del corredor público matriculado que corresponda según la jurisdicción de la operación. Corredores matriculados de iron nexo: Gimena Guido – cucicba Matrícula N. º 9619 (caba). Fernando Villafañe – cmcplm Matrícula N. º 1168 (Provincia de Buenos Aires).",
@@ -8659,7 +8480,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60747146": {
@@ -8700,7 +8521,7 @@
       "usd_m2_formatted": "USD 1.852/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60748373": {
@@ -8741,7 +8562,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752877": {
@@ -8782,7 +8603,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751426": {
@@ -8823,7 +8644,7 @@
       "usd_m2_formatted": "USD 1.636/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752184": {
@@ -8864,7 +8685,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T16:00:34.141651"
     },
     "ZPROP-60726567": {
@@ -8905,7 +8726,7 @@
       "usd_m2_formatted": "USD 1.580/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750583": {
@@ -8946,7 +8767,7 @@
       "usd_m2_formatted": "USD 1.981/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60752993": {
@@ -8987,7 +8808,7 @@
       "usd_m2_formatted": "USD 1.650/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750993": {
@@ -9028,7 +8849,7 @@
       "usd_m2_formatted": "USD 1.551/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60751738": {
@@ -9069,7 +8890,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60755365": {
@@ -9110,7 +8931,7 @@
       "usd_m2_formatted": "USD 1.086/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60750316": {
@@ -9151,7 +8972,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-19",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-11-19T19:30:23.878235"
     },
     "ZPROP-60758308": {
@@ -9192,7 +9013,7 @@
       "usd_m2_formatted": "USD 808/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759495": {
@@ -9233,7 +9054,7 @@
       "usd_m2_formatted": "USD 1.714/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60757893": {
@@ -9274,7 +9095,7 @@
       "usd_m2_formatted": "USD 1.483/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60761035": {
@@ -9315,7 +9136,7 @@
       "usd_m2_formatted": "USD 1.562/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60759571": {
@@ -9356,7 +9177,7 @@
       "usd_m2_formatted": "USD 1.356/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-20",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-11-20T16:00:24.288997"
     },
     "ZPROP-60782056": {
@@ -9397,7 +9218,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786057": {
@@ -9438,7 +9259,7 @@
       "usd_m2_formatted": "USD 1.386/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60786054": {
@@ -9479,7 +9300,7 @@
       "usd_m2_formatted": "USD 1.568/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60785355": {
@@ -9520,7 +9341,7 @@
       "usd_m2_formatted": "USD 1.658/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-24",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-11-24T16:00:27.743741"
     },
     "ZPROP-60789930": {
@@ -9561,7 +9382,7 @@
       "usd_m2_formatted": "USD 1.446/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T16:00:28.077112"
     },
     "ZPROP-60792382": {
@@ -9602,7 +9423,7 @@
       "usd_m2_formatted": "USD 924/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791778": {
@@ -9643,7 +9464,7 @@
       "usd_m2_formatted": "USD 1.250/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60791307": {
@@ -9684,7 +9505,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60790885": {
@@ -9725,7 +9546,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792818": {
@@ -9766,7 +9587,7 @@
       "usd_m2_formatted": "USD 1.053/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794052": {
@@ -9807,7 +9628,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60795176": {
@@ -9848,7 +9669,7 @@
       "usd_m2_formatted": "USD 1.955/m²",
       "benchmark_formatted": "USD 2.650/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60792842": {
@@ -9889,7 +9710,7 @@
       "usd_m2_formatted": "USD 1.706/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797569": {
@@ -9930,7 +9751,7 @@
       "usd_m2_formatted": "USD 948/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60794633": {
@@ -9971,7 +9792,7 @@
       "usd_m2_formatted": "USD 1.418/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60797332": {
@@ -10012,7 +9833,7 @@
       "usd_m2_formatted": "USD 2.019/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-25",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-11-25T19:30:25.403037"
     },
     "ZPROP-60803321": {
@@ -10053,7 +9874,7 @@
       "usd_m2_formatted": "USD 829/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60803820": {
@@ -10094,7 +9915,7 @@
       "usd_m2_formatted": "USD 1.667/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T12:00:24.546335"
     },
     "ZPROP-60807128": {
@@ -10135,7 +9956,7 @@
       "usd_m2_formatted": "USD 1.672/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60806281": {
@@ -10176,7 +9997,7 @@
       "usd_m2_formatted": "USD 1.782/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805278": {
@@ -10217,7 +10038,7 @@
       "usd_m2_formatted": "USD 1.547/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60805710": {
@@ -10258,7 +10079,7 @@
       "usd_m2_formatted": "USD 1.750/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60630472": {
@@ -10299,7 +10120,7 @@
       "usd_m2_formatted": "USD 1.979/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-26",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-11-26T16:00:29.770865"
     },
     "ZPROP-60812152": {
@@ -10340,7 +10161,7 @@
       "usd_m2_formatted": "USD 1.375/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60812317": {
@@ -10381,7 +10202,7 @@
       "usd_m2_formatted": "USD 1.840/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T16:00:26.452675"
     },
     "ZPROP-60813868": {
@@ -10422,7 +10243,7 @@
       "usd_m2_formatted": "USD 1.388/m²",
       "benchmark_formatted": "USD 2.400/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60812574": {
@@ -10463,7 +10284,7 @@
       "usd_m2_formatted": "USD 1.232/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60814821": {
@@ -10504,7 +10325,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T12:00:21.756891"
     },
     "ZPROP-60814882": {
@@ -10545,7 +10366,7 @@
       "usd_m2_formatted": "USD 1.106/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816819": {
@@ -10586,7 +10407,7 @@
       "usd_m2_formatted": "USD 1.420/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816783": {
@@ -10627,7 +10448,7 @@
       "usd_m2_formatted": "USD 1.796/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60816790": {
@@ -10668,7 +10489,7 @@
       "usd_m2_formatted": "USD 1.500/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60820248": {
@@ -10709,7 +10530,7 @@
       "usd_m2_formatted": "USD 1.794/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-11-27",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-11-27T19:30:21.065114"
     },
     "ZPROP-60843763": {
@@ -10750,7 +10571,7 @@
       "usd_m2_formatted": "USD 1.529/m²",
       "benchmark_formatted": "USD 2.500/m²",
       "first_seen_date": "2026-11-30",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-30T19:30:39.465801"
     },
     "ZPROP-60843744": {
@@ -10791,7 +10612,7 @@
       "usd_m2_formatted": "USD 1.000/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-30",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-30T19:30:39.465801"
     },
     "ZPROP-60843239": {
@@ -10832,7 +10653,7 @@
       "usd_m2_formatted": "USD 1.740/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-11-30",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-30T19:30:39.465801"
     },
     "ZPROP-60843692": {
@@ -10873,7 +10694,7 @@
       "usd_m2_formatted": "USD 1.205/m²",
       "benchmark_formatted": "USD 1.550/m²",
       "first_seen_date": "2026-11-30",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-30T19:30:39.465801"
     },
     "ZPROP-60843555": {
@@ -10914,7 +10735,7 @@
       "usd_m2_formatted": "USD 1.448/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-11-30",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-11-30T19:30:39.465801"
     },
     "ZPROP-60846116": {
@@ -10924,7 +10745,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 85.000",
       "price_val": 85000,
       "currency": "USD",
@@ -10955,7 +10776,7 @@
       "usd_m2_formatted": "USD 739/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-01",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-12-01T16:00:26.487631"
     },
     "ZPROP-60845597": {
@@ -10965,7 +10786,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 95.000",
       "price_val": 95000,
       "currency": "USD",
@@ -10996,7 +10817,7 @@
       "usd_m2_formatted": "USD 1.638/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-01",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-12-01T19:30:33.308822"
     },
     "ZPROP-60847625": {
@@ -11006,7 +10827,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 94.000",
       "price_val": 94000,
       "currency": "USD",
@@ -11037,7 +10858,7 @@
       "usd_m2_formatted": "USD 1.880/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-01",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-12-01T19:30:33.308822"
     },
     "ZPROP-60854763": {
@@ -11047,7 +10868,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 99.900",
       "price_val": 99900,
       "currency": "USD",
@@ -11078,8 +10899,131 @@
       "usd_m2_formatted": "USD 1.959/m²",
       "benchmark_formatted": "USD 3.000/m²",
       "first_seen_date": "2026-12-01",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-12-01T19:30:33.308822"
+    },
+    "ZPROP-60858047": {
+      "id": "ZPROP-60858047",
+      "title": "Departamento de 4 ambientes con dos patios – tucumán 983, cabadepartamento en planta baja, ubicado sobre la calle Tucumán al 900, entre Carlos Pellegrini y Suipacha, en un edificio de estilo antiguo con encanto. Cuenta con 78 m² cubiertos y aproximadamente 17 m² descubiertos, distribuidos en dos patios. La propiedad dispone de tres dormitorios, dos baños, living-comedor y cocina. Uno de los dormitorios y uno de los baños corresponden a lo que originalmente habría sido el sector de dependencias de servicio. Una propiedad con carácter, ambientes amplios y el atractivo de contar con espacios descubiertos propios, en una ubicación céntrica con acceso a múltiples medios de transporte, comercios y servicios. Superficie cubierta: 78 m²Superficie descubierta: 17 m² aprox. Superficie total: 95 m² aprox. Ambientes: 4Dormitorios: 3Baños: 2Ubicación: Tucumán 983, Ciudad Autónoma de Buenos Aires.",
+      "description": "Departamento de 4 ambientes con dos patios – tucumán 983, cabadepartamento en planta baja, ubicado sobre la calle Tucumán al 900, entre Carlos Pellegrini y Suipacha, en un edificio de estilo antiguo con encanto. Cuenta con 78 m² cubiertos y aproximadamente 17 m² descubiertos, distribuidos en dos patios. La propiedad dispone de tres dormitorios, dos baños, living-comedor y cocina. Uno de los dormitorios y uno de los baños corresponden a lo que originalmente habría sido el sector de dependencias de servicio. Una propiedad con carácter, ambientes amplios y el atractivo de contar con espacios descubiertos propios, en una ubicación céntrica con acceso a múltiples medios de transporte, comercios y servicios. Superficie cubierta: 78 m²Superficie descubierta: 17 m² aprox. Superficie total: 95 m² aprox. Ambientes: 4Dormitorios: 3Baños: 2Ubicación: Tucumán 983, Ciudad Autónoma de Buenos Aires.",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 80.000",
+      "price_val": 80000,
+      "currency": "USD",
+      "expenses_raw": "$ 330.000 Expensas",
+      "expenses_val": 330000,
+      "user_views": 32,
+      "features_raw": "95 m² tot. | 4 amb. | 3 dorm. | 2 baños",
+      "m2_tot": 95,
+      "m2_cub": null,
+      "ambientes": 4,
+      "dormitorios": 3,
+      "banos": 2,
+      "cocheras": null,
+      "location": "Retiro, Capital Federal",
+      "address": "Tucuman al 900",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/85/80/47/360x266/2096138068.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-4-ambientes-en-venta-en-caba-60858047.html",
+      "is_development": false,
+      "barrio": "Retiro",
+      "barrio_benchmark_m2": 2300,
+      "usd_m2": 842,
+      "discount_pct": 63.4,
+      "opportunity_score": 82,
+      "user_views_formatted": "32",
+      "badge_text": "🔥 Super Oportunidad",
+      "badge_class": "badge-super",
+      "price_usd_formatted": "USD 80.000",
+      "usd_m2_formatted": "USD 842/m²",
+      "benchmark_formatted": "USD 2.300/m²",
+      "first_seen_date": "2026-12-02",
+      "days_ago": 0,
+      "last_synced": "2026-12-02T12:00:19.998136"
+    },
+    "ZPROP-60858261": {
+      "id": "ZPROP-60858261",
+      "title": "Excelente departamento de 3 ambientes ubicado sobre la calle Vidt al 1800, a metros del emblemático Boulevard Charcas, uno de los corredores residenciales más cotizados, arbolados y elegantes de Palermo. Su entorno ofrece una calidad de vida inmejorable, combinando tranquilidad barrial con todo lo que Palermo tiene para ofrecer a pocas cuadras: Gastronomía y vida social: Cafés de especialidad, restaurantes de autor y propuestas gastronómicas sobre el mismo Boulevard Charcas, además de cercanía rápida a Palermo Soho y Palermo Hollywood. Espacios verdes y recreación: A pasos de la Plaza Güemes y a minutos a pie del Jardín Botánico, el Ecoparque, el Parque Las Heras y los Bosques de Palermo. Compras y servicios: Inmediata cercanía al shopping Alto Palermo, supermercados, gimnasios, centros médicos y polos comerciales sobre Av. Santa Fe y Av. Coronel Díaz. Conectividad total: Acceso rápido al Subte Línea D (estaciones Bulnes y Scalabrini Ortiz), al Tren San Martín y a decenas de líneas de colectivo (12, 29, 39, 92, 111, 128, 152, 160, 188, entre otras). La propiedad está situada en planta baja al frente dentro de un edificio sólido y bien mantenido, destacándose por su distribución funcional, cómodo acceso sin depender de ascensor y sus bajas expensas. Características principales: - Living-comedor: Amplio, cómodo y con vista al frente. Cocina independiente: Separada, funcional y con buen espacio de guardado. Dormitorios: Dos habitaciones de buenas dimensiones. Baño: Completo. Climatización: Equipado con aire acondicionado tipo Split y estufa de tiro balanceado, asegurando confort térmico todo el año. Datos relevantes: Expensas ordinarias: $185. 000 (valor muy competitivo para la zona y tipología). Una opción ideal tanto para vivienda permanente como para inversión de renta. Se deja constancia que las medidas, superficies, m2 y proporciones consignadas son aproximados, al igual que las medidas parciales y/o de los ambientes están sujetas a verificación y/o ajuste. El precio del inmueble puede ser modificado sin previo aviso. Fotos de carácter no contractual. Matricula C. M. Z. C 489 - Fabian Eduardo PersiniMatricula C. U. C. I. C. B. A 8562 - Matías Gabriel Persini",
+      "description": "Excelente departamento de 3 ambientes ubicado sobre la calle Vidt al 1800, a metros del emblemático Boulevard Charcas, uno de los corredores residenciales más cotizados, arbolados y elegantes de Palermo. Su entorno ofrece una calidad de vida inmejorable, combinando tranquilidad barrial con todo lo que Palermo tiene para ofrecer a pocas cuadras: Gastronomía y vida social: Cafés de especialidad, restaurantes de autor y propuestas gastronómicas sobre el mismo Boulevard Charcas, además de cercanía rápida a Palermo Soho y Palermo Hollywood. Espacios verdes y recreación: A pasos de la Plaza Güemes y a minutos a pie del Jardín Botánico, el Ecoparque, el Parque Las Heras y los Bosques de Palermo. Compras y servicios: Inmediata cercanía al shopping Alto Palermo, supermercados, gimnasios, centros médicos y polos comerciales sobre Av. Santa Fe y Av. Coronel Díaz. Conectividad total: Acceso rápido al Subte Línea D (estaciones Bulnes y Scalabrini Ortiz), al Tren San Martín y a decenas de líneas de colectivo (12, 29, 39, 92, 111, 128, 152, 160, 188, entre otras). La propiedad está situada en planta baja al frente dentro de un edificio sólido y bien mantenido, destacándose por su distribución funcional, cómodo acceso sin depender de ascensor y sus bajas expensas. Características principales: - Living-comedor: Amplio, cómodo y con vista al frente. Cocina independiente: Separada, funcional y con buen espacio de guardado. Dormitorios: Dos habitaciones de buenas dimensiones. Baño: Completo. Climatización: Equipado con aire acondicionado tipo Split y estufa de tiro balanceado, asegurando confort térmico todo el año. Datos relevantes: Expensas ordinarias: $185. 000 (valor muy competitivo para la zona y tipología). Una opción ideal tanto para vivienda permanente como para inversión de renta. Se deja constancia que las medidas, superficies, m2 y proporciones consignadas son aproximados, al igual que las medidas parciales y/o de los ambientes están sujetas a verificación y/o ajuste. El precio del inmueble puede ser modificado sin previo aviso. Fotos de carácter no contractual. Matricula C. M. Z. C 489 - Fabian Eduardo PersiniMatricula C. U. C. I. C. B. A 8562 - Matías Gabriel Persini",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 106.000",
+      "price_val": 106000,
+      "currency": "USD",
+      "expenses_raw": "$ 185.000 Expensas",
+      "expenses_val": 185000,
+      "user_views": 15,
+      "features_raw": "59 m² tot. | 3 amb. | 2 dorm. | 1 baño",
+      "m2_tot": 59,
+      "m2_cub": null,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Palermo, Capital Federal",
+      "address": "Vidt al 1800",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/85/82/61/360x266/2096146527.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-con-bajas-expensas-palermo-60858261.html",
+      "is_development": false,
+      "barrio": "Palermo",
+      "barrio_benchmark_m2": 3000,
+      "usd_m2": 1797,
+      "discount_pct": 40.1,
+      "opportunity_score": 75,
+      "user_views_formatted": "15",
+      "badge_text": "🔥 Super Oportunidad",
+      "badge_class": "badge-super",
+      "price_usd_formatted": "USD 106.000",
+      "usd_m2_formatted": "USD 1.797/m²",
+      "benchmark_formatted": "USD 3.000/m²",
+      "first_seen_date": "2026-12-02",
+      "days_ago": 0,
+      "last_synced": "2026-12-02T12:00:19.998136"
+    },
+    "ZPROP-60858216": {
+      "id": "ZPROP-60858216",
+      "title": "Departamento de 3 ambientes – Apto Credito- Apto ProfesionalDepartamento ubicado sobre Avenida Rivadavia, en una zona de excelente conectividad y amplia oferta de servicios. La unidad cuenta con ventilación natural en todos los ambientes, incluida la cocina y el baño. DistribuciónLiving-comedor luminoso. Cocina independiente con alacenas, bajo mesada, artefactos a gas y conexión para lavarropas, termotanque. Dos dormitorios con placares. Baño completo con ventana con salida al exterior. EdificioSe realizaron recientemente mejoras en la instalación de gas y la instalación eléctrica. El edificio dispone de: Cuatro ascensores. Acceso con rampa. Tótem de seguridad Prosegur. Cámaras de vigilancia. UbicaciónLa propiedad se encuentra en un sector estratégico de Caballito: A metros de la estación Río de Janeiro – Línea A. Varias líneas de colectivo sobre Av. Rivadavia. A 4 cuadras de Parque Rivadavia. En cumplimiento de las normas legales aplicables, informamos que los agentes no ejercen el corretaje inmobiliario. Todas las operaciones son concluidas por el corredor inmobiliario matriculado responsable de la oficinaPablo Ariel Juan cucicba 7458 - cmcpsi 6822",
+      "description": "Departamento de 3 ambientes – Apto Credito- Apto ProfesionalDepartamento ubicado sobre Avenida Rivadavia, en una zona de excelente conectividad y amplia oferta de servicios. La unidad cuenta con ventilación natural en todos los ambientes, incluida la cocina y el baño. DistribuciónLiving-comedor luminoso. Cocina independiente con alacenas, bajo mesada, artefactos a gas y conexión para lavarropas, termotanque. Dos dormitorios con placares. Baño completo con ventana con salida al exterior. EdificioSe realizaron recientemente mejoras en la instalación de gas y la instalación eléctrica. El edificio dispone de: Cuatro ascensores. Acceso con rampa. Tótem de seguridad Prosegur. Cámaras de vigilancia. UbicaciónLa propiedad se encuentra en un sector estratégico de Caballito: A metros de la estación Río de Janeiro – Línea A. Varias líneas de colectivo sobre Av. Rivadavia. A 4 cuadras de Parque Rivadavia. En cumplimiento de las normas legales aplicables, informamos que los agentes no ejercen el corretaje inmobiliario. Todas las operaciones son concluidas por el corredor inmobiliario matriculado responsable de la oficinaPablo Ariel Juan cucicba 7458 - cmcpsi 6822",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 108.000",
+      "price_val": 108000,
+      "currency": "USD",
+      "expenses_raw": "$ 180.000 Expensas",
+      "expenses_val": 180000,
+      "user_views": 55,
+      "features_raw": "53 m² tot. | 3 amb. | 2 dorm. | 1 baño",
+      "m2_tot": 53,
+      "m2_cub": null,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Caballito, Capital Federal",
+      "address": "Avenida Rivadavia  al 4500",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/85/82/16/360x266/2096145426.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-en-caballito-av-60858216.html",
+      "is_development": false,
+      "barrio": "Caballito",
+      "barrio_benchmark_m2": 2150,
+      "usd_m2": 2038,
+      "discount_pct": 5.2,
+      "opportunity_score": 30,
+      "user_views_formatted": "55",
+      "badge_text": "🏷️ Buen Precio",
+      "badge_class": "badge-good",
+      "price_usd_formatted": "USD 108.000",
+      "usd_m2_formatted": "USD 2.038/m²",
+      "benchmark_formatted": "USD 2.150/m²",
+      "first_seen_date": "2026-12-02",
+      "days_ago": 0,
+      "last_synced": "2026-12-02T12:00:19.998136"
     }
   }
 }
