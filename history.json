@@ -7584,7 +7584,7 @@
       "barrio": "Villa Crespo"
     }
   },
-  "last_run": "2026-12-06T12:07:10.499630",
+  "last_run": "2026-12-06T14:00:08.260610",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8479,7 +8479,7 @@
     },
     {
       "date": "2026-12-06",
-      "timestamp": "2026-12-06T12:07:10.540899",
+      "timestamp": "2026-12-06T14:00:08.299547",
       "total_properties": 48,
       "new_today": 48,
       "avg_usd_m2": 1523,
