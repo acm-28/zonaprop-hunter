@@ -7702,9 +7702,19 @@
       "first_seen": "2026-12-11",
       "last_price": 100000,
       "barrio": "Palermo"
+    },
+    "ZPROP-60936233": {
+      "first_seen": "2026-12-11",
+      "last_price": 90000,
+      "barrio": "Recoleta"
+    },
+    "ZPROP-60934807": {
+      "first_seen": "2026-12-11",
+      "last_price": 74000,
+      "barrio": "Almagro"
     }
   },
-  "last_run": "2026-12-11T16:00:22.822104",
+  "last_run": "2026-12-11T19:30:24.058365",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8632,10 +8642,10 @@
     },
     {
       "date": "2026-12-11",
-      "timestamp": "2026-12-11T16:00:22.860024",
-      "total_properties": 39,
-      "new_today": 39,
-      "avg_usd_m2": 1525,
+      "timestamp": "2026-12-11T19:30:24.097566",
+      "total_properties": 41,
+      "new_today": 41,
+      "avg_usd_m2": 1530,
       "min_price": 68900,
       "median_price": 85000,
       "super_deals_count": 21,
@@ -10035,7 +10045,7 @@
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
-      "last_synced": "2026-12-11T16:00:22.822104"
+      "last_synced": "2026-12-11T19:30:24.058365"
     },
     "ZPROP-60929465": {
       "id": "ZPROP-60929465",
@@ -10158,7 +10168,7 @@
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
-      "last_synced": "2026-12-11T16:00:22.822104"
+      "last_synced": "2026-12-11T19:30:24.058365"
     },
     "ZPROP-60933952": {
       "id": "ZPROP-60933952",
@@ -10241,6 +10251,88 @@
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
       "last_synced": "2026-12-11T16:00:22.822104"
+    },
+    "ZPROP-60936233": {
+      "id": "ZPROP-60936233",
+      "title": "Departamento de 3 ambientes en Recoleta, sobre Rodríguez Peña, entre Arenales y Av. Santa Fe. Living comedor, 2 dormitorios, 1 baño completo y 1 toilette, cocina independiente con lavadero, agua caliente con termotanque. Aire acondicionado individual. Edificio con hall de buen nivel, ascensor. Encargado con horario convencional. Excelente ubicación para vivienda, inversión o renta. Unidad en buen estado.",
+      "description": "Departamento de 3 ambientes en Recoleta, sobre Rodríguez Peña, entre Arenales y Av. Santa Fe. Living comedor, 2 dormitorios, 1 baño completo y 1 toilette, cocina independiente con lavadero, agua caliente con termotanque. Aire acondicionado individual. Edificio con hall de buen nivel, ascensor. Encargado con horario convencional. Excelente ubicación para vivienda, inversión o renta. Unidad en buen estado.",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 90.000",
+      "price_val": 90000,
+      "currency": "USD",
+      "expenses_raw": "$ 267.000 Expensas",
+      "expenses_val": 267000,
+      "user_views": 55,
+      "features_raw": "48 m² tot. | 3 amb. | 2 dorm. | 1 baño",
+      "m2_tot": 48,
+      "m2_cub": null,
+      "ambientes": 3,
+      "dormitorios": 2,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Recoleta, Capital Federal",
+      "address": "Rodríguez Peña y Arenales",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/93/62/33/360x266/2098104883.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-recoleta-60936233.html",
+      "is_development": false,
+      "barrio": "Recoleta",
+      "barrio_benchmark_m2": 2600,
+      "usd_m2": 1875,
+      "discount_pct": 27.9,
+      "opportunity_score": 64,
+      "user_views_formatted": "55",
+      "badge_text": "💎 Gran Oportunidad",
+      "badge_class": "badge-great",
+      "price_usd_formatted": "USD 90.000",
+      "usd_m2_formatted": "USD 1.875/m²",
+      "benchmark_formatted": "USD 2.600/m²",
+      "first_seen_date": "2026-12-11",
+      "days_ago": 0,
+      "last_synced": "2026-12-11T19:30:24.058365"
+    },
+    "ZPROP-60934807": {
+      "id": "ZPROP-60934807",
+      "title": "Departamento en venta – almagro. Ubicación: Mario Bravo al 00 (entre Av. Rivadavia y Bartolomé Mitre) – caba. Valor: usd 74. 000 (Bajó de precio – antes usd 78. 000) Expensas: $140. 000. Características principales: Tipología: 2 ambientes en Planta Baja con 2 patios. Superficie: 53, 53 m² totales (41, 98 m² cubiertos + 11, 55 m² descubiertos). Disposición: Planta Baja interna (súper tranquilo y silencioso). Orientación Este. Distribución: Living comedor con hogar/chimenea (tiro balanceado) y salida al primer patio, 1 dormitorio con placard empotrado y salida directa al segundo patio, cocina equipada (muebles altos y bajos), área de servicio/lavadero y baño completo con bañera y bidet. Edificio: 65 años de antigüedad, 9 pisos, 3 deptos por piso, ascensor, acceso con rampa y seguridad diurna. Buen mantenimiento (mayoría de propietarios). Puntos destacados: 2 Patios (con espacio de parrilla) Apto Profesional (ideal home office) Apto Mascotas. Ubicación estratégica: A 50 mts de transporte público y a 2 cuadras del Subte (Línea A - Castro Barros). (Nota: No es apto crédito) “El inmueble cuenta con condiciones de accesibilidad para personas con movilidad reducida (Ley 5115). ” L. A. Propiedades. Contactanos para coordinar una visita! / *Las descripciones arquitectónicas, valores de expensas, impuestos o servicios, fotos y medidas de las propiedades son aproximados. Los datos fueron proporcionados por el propietario y pueden no estar actualizados a la hora de la visualización de este aviso por lo cual pueden arrojar inexactitudes o discordancias con las que surjan de los las facturas, títulos o planos legales del inmueble. Se pondrá a disposición del interesado la documentación necesaria a fin de realizar las verificaciones respectivas previamente a la realización de cualquier operación, requiriendo por sí o sus profesionales la documentación que corresponda. *Inciso 8 del artículo 10 de la Ley 2340 (texto consolidado según Ley N° 5666). Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes\", segun Art. 4 de la Ley 5. 859 de C. A. B. A. Todas las operaciones están a cargo de la martillera pública Jorgelina Bonetto Guerrero. Cucicba8780 - caba. Nancy Moscovich cmcpsi 1083 - Pcia de Buenos Aires",
+      "description": "Departamento en venta – almagro. Ubicación: Mario Bravo al 00 (entre Av. Rivadavia y Bartolomé Mitre) – caba. Valor: usd 74. 000 (Bajó de precio – antes usd 78. 000) Expensas: $140. 000. Características principales: Tipología: 2 ambientes en Planta Baja con 2 patios. Superficie: 53, 53 m² totales (41, 98 m² cubiertos + 11, 55 m² descubiertos). Disposición: Planta Baja interna (súper tranquilo y silencioso). Orientación Este. Distribución: Living comedor con hogar/chimenea (tiro balanceado) y salida al primer patio, 1 dormitorio con placard empotrado y salida directa al segundo patio, cocina equipada (muebles altos y bajos), área de servicio/lavadero y baño completo con bañera y bidet. Edificio: 65 años de antigüedad, 9 pisos, 3 deptos por piso, ascensor, acceso con rampa y seguridad diurna. Buen mantenimiento (mayoría de propietarios). Puntos destacados: 2 Patios (con espacio de parrilla) Apto Profesional (ideal home office) Apto Mascotas. Ubicación estratégica: A 50 mts de transporte público y a 2 cuadras del Subte (Línea A - Castro Barros). (Nota: No es apto crédito) “El inmueble cuenta con condiciones de accesibilidad para personas con movilidad reducida (Ley 5115). ” L. A. Propiedades. Contactanos para coordinar una visita! / *Las descripciones arquitectónicas, valores de expensas, impuestos o servicios, fotos y medidas de las propiedades son aproximados. Los datos fueron proporcionados por el propietario y pueden no estar actualizados a la hora de la visualización de este aviso por lo cual pueden arrojar inexactitudes o discordancias con las que surjan de los las facturas, títulos o planos legales del inmueble. Se pondrá a disposición del interesado la documentación necesaria a fin de realizar las verificaciones respectivas previamente a la realización de cualquier operación, requiriendo por sí o sus profesionales la documentación que corresponda. *Inciso 8 del artículo 10 de la Ley 2340 (texto consolidado según Ley N° 5666). Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes\", segun Art. 4 de la Ley 5. 859 de C. A. B. A. Todas las operaciones están a cargo de la martillera pública Jorgelina Bonetto Guerrero. Cucicba8780 - caba. Nancy Moscovich cmcpsi 1083 - Pcia de Buenos Aires",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 74.000",
+      "price_val": 74000,
+      "currency": "USD",
+      "expenses_raw": "$ 140.000 Expensas",
+      "expenses_val": 140000,
+      "user_views": 15,
+      "features_raw": "53 m² tot. | 2 amb. | 1 dorm. | 1 baño",
+      "m2_tot": 53,
+      "m2_cub": null,
+      "ambientes": 2,
+      "dormitorios": 1,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Almagro, Capital Federal",
+      "address": "Mario Bravo 0",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/93/48/07/360x266/2098070830.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-en-almagro-capital-federal-60934807.html",
+      "is_development": false,
+      "barrio": "Almagro",
+      "barrio_benchmark_m2": 1850,
+      "usd_m2": 1396,
+      "discount_pct": 24.5,
+      "opportunity_score": 60,
+      "user_views_formatted": "15",
+      "badge_text": "💎 Gran Oportunidad",
+      "badge_class": "badge-great",
+      "price_usd_formatted": "USD 74.000",
+      "usd_m2_formatted": "USD 1.396/m²",
+      "benchmark_formatted": "USD 1.850/m²",
+      "first_seen_date": "2026-12-11",
+      "days_ago": 0,
+      "last_synced": "2026-12-11T19:30:24.058365"
     }
   }
 }
