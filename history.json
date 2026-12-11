@@ -7692,9 +7692,19 @@
       "first_seen": "2026-12-11",
       "last_price": 77900,
       "barrio": "Almagro"
+    },
+    "ZPROP-60933952": {
+      "first_seen": "2026-12-11",
+      "last_price": 74900,
+      "barrio": "Recoleta"
+    },
+    "ZPROP-60931873": {
+      "first_seen": "2026-12-11",
+      "last_price": 100000,
+      "barrio": "Palermo"
     }
   },
-  "last_run": "2026-12-11T12:00:24.834770",
+  "last_run": "2026-12-11T16:00:22.822104",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8622,13 +8632,13 @@
     },
     {
       "date": "2026-12-11",
-      "timestamp": "2026-12-11T12:00:24.875658",
-      "total_properties": 37,
-      "new_today": 37,
-      "avg_usd_m2": 1512,
+      "timestamp": "2026-12-11T16:00:22.860024",
+      "total_properties": 39,
+      "new_today": 39,
+      "avg_usd_m2": 1525,
       "min_price": 68900,
       "median_price": 85000,
-      "super_deals_count": 19,
+      "super_deals_count": 21,
       "top_neighborhoods": []
     }
   ],
@@ -10025,7 +10035,7 @@
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
-      "last_synced": "2026-12-11T12:00:24.834770"
+      "last_synced": "2026-12-11T16:00:22.822104"
     },
     "ZPROP-60929465": {
       "id": "ZPROP-60929465",
@@ -10066,7 +10076,7 @@
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
-      "last_synced": "2026-12-11T12:00:24.834770"
+      "last_synced": "2026-12-11T16:00:22.822104"
     },
     "ZPROP-60930041": {
       "id": "ZPROP-60930041",
@@ -10148,7 +10158,89 @@
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-11",
       "days_ago": 0,
-      "last_synced": "2026-12-11T12:00:24.834770"
+      "last_synced": "2026-12-11T16:00:22.822104"
+    },
+    "ZPROP-60933952": {
+      "id": "ZPROP-60933952",
+      "title": "Venta de Monoambiente en Recoleta – Amplio Patio – Contrafrente – Luminoso - Apto CreditoUbicado en la prestigiosa zona de Recoleta, este funcional monoambiente ofrece un diseño inteligente y una excelente distribución. Al ingresar, un hall nos conduce al baño completo y al espacio social, donde se encuentra la cocina integrada. La cocina está equipada con horno y anafe a gas, además de ofrecer amplios espacios de guardado en bajomesada y alacena. Una de las joyas de esta propiedad es su hermoso patio, que proporciona una ventilación excepcional y una gran luminosidad al departamento. El patio, con su generoso espacio, incluye una zona semicubierta que puede utilizarse para diversas actividades, permitiendo disfrutar del sol, el aire libre y un ambiente de tranquilidad. El edificio cuenta con dos ascensores y es accesible para personas con discapacidades físicas. Las superficies y medidas son orientativas y sujetas a verificación con la documentación oficial. Los servicios incluyen agua corriente, electricidad y encargado. No pierda la oportunidad de vivir en una de las áreas más codiciadas de Capital Federal, donde la comodidad y el confort se combinan con la tranquilidad de un espacio bien diseñado. Contáctenos para más información y para coordinar una visita. superficies: Superficie Cubierta: 31, 60m2Superficie Semicubierta 1, 92m2Superficie Descubierta: 18, 96m2superficie total: 52, 48m2legal: El presente inmueble es accesible para personas con discapacidades físicas. Las medidas son orientativas y las definitivas son las que surgen de la escritura. La descripción del inmueble, servicios y medidas pueden no ajustarse a sus características y medidas reales y/o actuales. Los datos pueden no estar actualizados a la hora de la visualización del aviso. Pueden existir inexactitudes, producto del paso del tiempo. Previo a cualquier operación, el interesado deberá verificar la veracidad de la información, requiriendo las copias necesarias de la documentación. Se encuentra prohibido cobrar comisiones inmobiliarias y gastos de gestoría de informes a los inquilinos que sean personas físicas. Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. comercializa: bermejo edgardo carlos propiedades- corredor inmobiliario cucicba matrícula 7899",
+      "description": "Venta de Monoambiente en Recoleta – Amplio Patio – Contrafrente – Luminoso - Apto CreditoUbicado en la prestigiosa zona de Recoleta, este funcional monoambiente ofrece un diseño inteligente y una excelente distribución. Al ingresar, un hall nos conduce al baño completo y al espacio social, donde se encuentra la cocina integrada. La cocina está equipada con horno y anafe a gas, además de ofrecer amplios espacios de guardado en bajomesada y alacena. Una de las joyas de esta propiedad es su hermoso patio, que proporciona una ventilación excepcional y una gran luminosidad al departamento. El patio, con su generoso espacio, incluye una zona semicubierta que puede utilizarse para diversas actividades, permitiendo disfrutar del sol, el aire libre y un ambiente de tranquilidad. El edificio cuenta con dos ascensores y es accesible para personas con discapacidades físicas. Las superficies y medidas son orientativas y sujetas a verificación con la documentación oficial. Los servicios incluyen agua corriente, electricidad y encargado. No pierda la oportunidad de vivir en una de las áreas más codiciadas de Capital Federal, donde la comodidad y el confort se combinan con la tranquilidad de un espacio bien diseñado. Contáctenos para más información y para coordinar una visita. superficies: Superficie Cubierta: 31, 60m2Superficie Semicubierta 1, 92m2Superficie Descubierta: 18, 96m2superficie total: 52, 48m2legal: El presente inmueble es accesible para personas con discapacidades físicas. Las medidas son orientativas y las definitivas son las que surgen de la escritura. La descripción del inmueble, servicios y medidas pueden no ajustarse a sus características y medidas reales y/o actuales. Los datos pueden no estar actualizados a la hora de la visualización del aviso. Pueden existir inexactitudes, producto del paso del tiempo. Previo a cualquier operación, el interesado deberá verificar la veracidad de la información, requiriendo las copias necesarias de la documentación. Se encuentra prohibido cobrar comisiones inmobiliarias y gastos de gestoría de informes a los inquilinos que sean personas físicas. Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. comercializa: bermejo edgardo carlos propiedades- corredor inmobiliario cucicba matrícula 7899",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 74.900",
+      "price_val": 74900,
+      "currency": "USD",
+      "expenses_raw": "",
+      "expenses_val": null,
+      "user_views": 55,
+      "features_raw": "52 m² tot. | 1 amb. | 1 baño",
+      "m2_tot": 52,
+      "m2_cub": null,
+      "ambientes": 1,
+      "dormitorios": null,
+      "banos": 1,
+      "cocheras": null,
+      "location": "Recoleta, Capital Federal",
+      "address": "AV Cordoba  al 2600",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/93/39/52/360x266/2098047438.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-monoambiente-en-recoleta-con-patio-60933952.html",
+      "is_development": false,
+      "barrio": "Recoleta",
+      "barrio_benchmark_m2": 2600,
+      "usd_m2": 1440,
+      "discount_pct": 44.6,
+      "opportunity_score": 85,
+      "user_views_formatted": "55",
+      "badge_text": "🔥 Super Oportunidad",
+      "badge_class": "badge-super",
+      "price_usd_formatted": "USD 74.900",
+      "usd_m2_formatted": "USD 1.440/m²",
+      "benchmark_formatted": "USD 2.600/m²",
+      "first_seen_date": "2026-12-11",
+      "days_ago": 0,
+      "last_synced": "2026-12-11T16:00:22.822104"
+    },
+    "ZPROP-60931873": {
+      "id": "ZPROP-60931873",
+      "title": "Excelente departamento en edificio moderno, con una distribución funcional que permite aprovechar los espacios como un cómodo 2 ambientes. Características principales: * Superficie total: 48 m² * Superficie cubierta: 45 m² * piso, contrafrente. * Ambiente dividido con dormitorio independiente. * Living luminoso con ventilación natural. * Patio privado. * Balcón cerrado tipo jardín de invierno con vista a la pileta. * Cocina completa. * Baño completo y toilette. * Aire acondicionado frío/calor. * Apto profesional. * Apto crédito. * Antigüedad: 13 años. Amenities del edificio: * Piscina. * Gimnasio. * Terraza con parrilla. * sum. * Laundry. Ubicación estratégica. Sobre Av. Córdoba, entre Medrano y Salguero, con excelente conectividad y cercanía al subte, múltiples líneas de colectivos, universidades, centros médicos y una amplia oferta comercial y gastronómica. Una propiedad versátil, ideal tanto para vivienda como para inversión. Su distribución permite utilizarla como departamento de 2 ambientes, oficina, estudio o consultorio profesional. Una excelente oportunidad para quienes buscan comodidad, espacios exteriores y amenities en una ubicación privilegiada de Palermo.",
+      "description": "Excelente departamento en edificio moderno, con una distribución funcional que permite aprovechar los espacios como un cómodo 2 ambientes. Características principales: * Superficie total: 48 m² * Superficie cubierta: 45 m² * piso, contrafrente. * Ambiente dividido con dormitorio independiente. * Living luminoso con ventilación natural. * Patio privado. * Balcón cerrado tipo jardín de invierno con vista a la pileta. * Cocina completa. * Baño completo y toilette. * Aire acondicionado frío/calor. * Apto profesional. * Apto crédito. * Antigüedad: 13 años. Amenities del edificio: * Piscina. * Gimnasio. * Terraza con parrilla. * sum. * Laundry. Ubicación estratégica. Sobre Av. Córdoba, entre Medrano y Salguero, con excelente conectividad y cercanía al subte, múltiples líneas de colectivos, universidades, centros médicos y una amplia oferta comercial y gastronómica. Una propiedad versátil, ideal tanto para vivienda como para inversión. Su distribución permite utilizarla como departamento de 2 ambientes, oficina, estudio o consultorio profesional. Una excelente oportunidad para quienes buscan comodidad, espacios exteriores y amenities en una ubicación privilegiada de Palermo.",
+      "source": "Zonaprop",
+      "source_badge": "🔵 Zonaprop",
+      "publication_date_text": "Publicado hoy",
+      "is_new": true,
+      "price_raw": "USD 100.000",
+      "price_val": 100000,
+      "currency": "USD",
+      "expenses_raw": "$ 230.000 Expensas",
+      "expenses_val": 230000,
+      "user_views": 65,
+      "features_raw": "48 m² tot. | 1 amb. | 2 baños",
+      "m2_tot": 48,
+      "m2_cub": null,
+      "ambientes": 1,
+      "dormitorios": null,
+      "banos": 2,
+      "cocheras": null,
+      "location": "Palermo Viejo, Palermo",
+      "address": "Avenida Cordoba 3700",
+      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/93/18/73/360x266/2097997494.jpg?isFirstImage=true",
+      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-monoambiente-apto-credito-y-amenities-palermo-60931873.html",
+      "is_development": false,
+      "barrio": "Palermo",
+      "barrio_benchmark_m2": 3000,
+      "usd_m2": 2083,
+      "discount_pct": 30.6,
+      "opportunity_score": 64,
+      "user_views_formatted": "65",
+      "badge_text": "🔥 Super Oportunidad",
+      "badge_class": "badge-super",
+      "price_usd_formatted": "USD 100.000",
+      "usd_m2_formatted": "USD 2.083/m²",
+      "benchmark_formatted": "USD 3.000/m²",
+      "first_seen_date": "2026-12-11",
+      "days_ago": 0,
+      "last_synced": "2026-12-11T16:00:22.822104"
     }
   }
 }
