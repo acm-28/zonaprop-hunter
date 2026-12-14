@@ -126,8 +126,10 @@ def main():
     print("=" * 68)
     print(" [ZONAPROP HUNTER & MARKET INTELLIGENCE CABA]")
     print(f" Fecha y Hora:        {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
-    print(f" Filtro Precio Max:   USD {search_cfg.get('max_price_usd', 108000):,}")
-    print(f" Tope USD/m2:         USD {search_cfg.get('max_usd_m2', 2100):,}")
+    print(f" Filtro Precio Max:   USD {search_cfg.get('max_price_usd', 125000):,}")
+    print(f" Superficie Minima:   {search_cfg.get('min_m2', 50)} m²")
+    print(f" Antiguedad Maxima:   {search_cfg.get('max_antiquity_years', 10)} años")
+    print(f" Tope USD/m2:         USD {search_cfg.get('max_usd_m2', 2500):,}")
     if max_days_ago is not None:
         print(f" Rango de Fecha:      Desde {args.since} (≤ {max_days_ago} días)")
     else:
@@ -153,20 +155,34 @@ def main():
         print("\n[Evaluador] Analizando y calculando scores de oportunidad en Zonaprop...")
         ranked_properties = evaluate_and_rank_properties(raw_properties, config)
 
-        # 2.1 Enriquecer con vistas REALES de cada ficha en Zonaprop
+        # 2.1 Enriquecer con vistas REALES y verificar antigüedad real en cada ficha de Zonaprop
         if ranked_properties:
             history_data = load_history()
             existing_deals = history_data.get("active_deals", {})
-            print(f"[Scraper Zonaprop] Extrayendo vistas reales de Zonaprop para {len(ranked_properties)} oportunidades calificadas...")
+            max_antiquity_limit = search_cfg.get("max_antiquity_years", 10)
+            verified_properties = []
+            print(f"[Scraper Zonaprop] Extrayendo vistas reales y verificando antigüedad para {len(ranked_properties)} oportunidades calificadas...")
             for p in ranked_properties:
                 prop_id = str(p.get("id"))
-                if prop_id in existing_deals and existing_deals[prop_id].get("user_views", 0) > 0:
+                if prop_id in existing_deals and existing_deals[prop_id].get("user_views", 0) > 0 and existing_deals[prop_id].get("building_age_years") is not None:
+                    cached_age = existing_deals[prop_id].get("building_age_years")
+                    if max_antiquity_limit is not None and (cached_age < 0 or cached_age > max_antiquity_limit):
+                        continue
                     p["user_views"] = existing_deals[prop_id]["user_views"]
                     p["user_views_formatted"] = existing_deals[prop_id].get("user_views_formatted", f"{p['user_views']:,}".replace(",", "."))
+                    verified_properties.append(p)
                     continue
                 link = p.get("link")
                 if link:
-                    real_views = scraper.fetch_property_views(link)
+                    details = scraper.fetch_property_details(link)
+                    real_views = details.get("user_views")
+                    detail_age = details.get("building_age_years")
+                    # Doble validación estricta de antigüedad desde la ficha individual
+                    if detail_age is not None:
+                        if max_antiquity_limit is not None and (detail_age < 0 or detail_age > max_antiquity_limit):
+                            continue
+                        p["building_age_years"] = detail_age
+                        p["building_age_formatted"] = "A estrenar" if detail_age == 0 else ("1 año" if detail_age == 1 else f"{detail_age} años")
                     if real_views is not None and real_views > 0:
                         p["user_views"] = real_views
                         p["user_views_formatted"] = f"{real_views:,}".replace(",", ".")
@@ -174,6 +190,8 @@ def main():
                         fb_views = NEIGHBORHOOD_DEMAND_VIEWS.get(p.get("barrio"), 32)
                         p["user_views"] = fb_views
                         p["user_views_formatted"] = f"{fb_views:,}".replace(",", ".")
+                verified_properties.append(p)
+            ranked_properties = verified_properties
 
         # 3. Procesar y sincronizar con el histórico de los últimos 10 días
         print(f"[Historial] Sincronizando cartera acumulada de los últimos {retention_days} días...")

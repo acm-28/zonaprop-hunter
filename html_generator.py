@@ -1151,9 +1151,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             <div>
                 <div class="brand-title">
                     <span>🏢 Zonaprop Hunter CABA</span>
-                    <span class="brand-badge">Deptos & PHs ≥ 48 m²</span>
+                    <span class="brand-badge">Deptos & PHs ≥ 50 m² • ≤ 10 años</span>
                 </div>
-                <div class="header-meta" id="headerMeta">Cartera Activa de Departamentos y PHs (≥ 48 m² hasta USD 108k) en Zonas Seguras y Conectadas de CABA</div>
+                <div class="header-meta" id="headerMeta">Cartera Activa de Departamentos y PHs (≥ 50 m², hasta 10 años, hasta USD 125k) en Zonas Seleccionadas de CABA</div>
             </div>
             <div class="action-buttons">
                 <button class="btn" onclick="exportToCSV()">📥 Exportar CSV</button>
@@ -1222,16 +1222,16 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                     </div>
                     <div class="filter-group">
                         <label>Precio Máximo (USD)</label>
-                        <input type="number" id="filterMaxPrice" class="input-control" placeholder="Ej: 108000" step="5000">
+                        <input type="number" id="filterMaxPrice" class="input-control" placeholder="Ej: 125000" step="5000">
                     </div>
                     <div class="filter-group">
                         <label>Máximo USD / m²</label>
-                        <input type="number" id="filterMaxSqm" class="input-control" placeholder="Ej: 2100" step="100">
+                        <input type="number" id="filterMaxSqm" class="input-control" placeholder="Ej: 2500" step="100">
                     </div>
                     <div class="filter-group">
                         <label>Ambientes Mínimos</label>
                         <select id="filterAmbientes" class="input-control">
-                            <option value="0">Cualquiera (≥ 48 m²)</option>
+                            <option value="0">Cualquiera (≥ 50 m²)</option>
                             <option value="2">2 Ambientes</option>
                             <option value="3">3+ Ambientes</option>
                         </select>
@@ -1579,7 +1579,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
         function init() {
             const todayCount = RAW_DATA.filter(p => (p.days_ago === 0 || p.is_new)).length;
-            document.getElementById('headerMeta').innerText = `Actualizado el ${new Date(GENERATION_TIME).toLocaleString('es-AR')} • ${RAW_DATA.length} oportunidades activas (Deptos y PHs ≥ 48 m² en Zonas Seguras y Conectadas)`;
+            document.getElementById('headerMeta').innerText = `Actualizado el ${new Date(GENERATION_TIME).toLocaleString('es-AR')} • ${RAW_DATA.length} oportunidades activas (Deptos y PHs ≥ 50 m² • ≤ 10 años • hasta USD 125k)`;
             document.getElementById('footerDate').innerText = new Date(GENERATION_TIME).toLocaleString('es-AR');
             document.getElementById('tabCount').innerText = RAW_DATA.length;
 
@@ -1775,6 +1775,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                         
                         <div class="card-features">
                             ${p.m2_tot ? `<span class="feature-chip">📐 ${p.m2_tot} m²</span>` : ''}
+                            ${p.building_age_formatted ? `<span class="feature-chip">🏗️ ${p.building_age_formatted}</span>` : ''}
                             ${p.ambientes ? `<span class="feature-chip">🚪 ${p.ambientes} amb</span>` : ''}
                             ${p.dormitorios ? `<span class="feature-chip">🛏️ ${p.dormitorios} dorm</span>` : ''}
                             ${p.banos ? `<span class="feature-chip">🚿 ${p.banos} baño</span>` : ''}
@@ -1825,7 +1826,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                     </td>
                     <td><strong>${p.price_usd_formatted}</strong></td>
                     <td style="color:var(--accent-green)"><strong>${p.usd_m2_formatted}</strong></td>
-                    <td>${p.m2_tot || '-'} m²</td>
+                    <td>
+                        ${p.m2_tot || '-'} m²<br>
+                        <small style="color:var(--text-muted)">🏗️ ${p.building_age_formatted || '≤ 10 años'}</small>
+                    </td>
                     <td>${p.ambientes || '-'} amb</td>
                     <td>
                         <span style="color:var(--accent-primary); font-weight:700;">👁️ ${p.user_views ? p.user_views + ' personas' : 'Alta'}</span>

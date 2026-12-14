@@ -20,12 +20,18 @@ def extract_days_ago_from_text(pub_text: str) -> int:
         return 0
     if "ayer" in t:
         return 1
-    m = re.search(r'hace\s+(\d+)\s+d[ií]as', t)
+    m = re.search(r'(\d+)\s+d[ií]a', t)
     if m:
         return int(m.group(1))
-    m = re.search(r'(\d+)\s+d[ií]as', t)
+    m = re.search(r'(\d+)\s+semana', t)
     if m:
-        return int(m.group(1))
+        return int(m.group(1)) * 7
+    m = re.search(r'(\d+)\s+mes', t)
+    if m:
+        return int(m.group(1)) * 30
+    if "a\u00f1o" in t or "ano" in t:
+        m = re.search(r'(\d+)\s+a[ñn]o', t)
+        return (int(m.group(1)) if m else 1) * 365
     return 0
 
 HISTORY_FILE = os.path.join(os.path.dirname(__file__), "history.json")
@@ -80,35 +86,50 @@ def merge_and_sync_history(today_properties: List[Dict[str, Any]], retention_day
     config_path = os.path.join(os.path.dirname(__file__), "config.json")
     allowed_barrios = []
     excluded_barrios = []
-    min_m2_filter = 48
+    min_m2_filter = 50
+    max_price_filter = 125000
+    max_antiquity_filter = 10
+    def _norm(t):
+        if not t: return ""
+        return unicodedata.normalize('NFKD', str(t)).encode('ASCII', 'ignore').decode('ASCII').strip().lower()
     if os.path.exists(config_path):
         try:
             with open(config_path, "r", encoding="utf-8") as f:
                 cfg_search = json.load(f).get("search", {})
-                min_m2_filter = cfg_search.get("min_m2", 48)
-                def _norm(t):
-                    if not t: return ""
-                    return unicodedata.normalize('NFKD', str(t)).encode('ASCII', 'ignore').decode('ASCII').strip().lower()
+                min_m2_filter = cfg_search.get("min_m2", 50)
+                max_price_filter = cfg_search.get("max_price_usd", 125000)
+                max_antiquity_filter = cfg_search.get("max_antiquity_years", 10)
                 allowed_barrios = [_norm(b) for b in cfg_search.get("allowed_barrios", []) if b]
                 excluded_barrios = [_norm(b) for b in cfg_search.get("excluded_barrios", []) if b]
         except Exception:
             pass
 
-    # 2. Purgar oportunidades con más de retention_days, menor metraje (< 48 m2), barrio excluido o sin buen precio
+    # 2. Purgar oportunidades con más de retention_days, menor metraje (< 50 m2), precio > 125k, antigüedad > 10 años, barrio excluido o sin buen precio
     purged_deals = {}
     for prop_id, prop_data in active_deals.items():
         first_seen_str = prop_data.get("first_seen_date", today_str)
         badge = prop_data.get("badge_text", "")
         disc = prop_data.get("discount_pct", 0)
         m2_tot = prop_data.get("m2_tot") or 0
+        price_val = prop_data.get("price_val") or 0
+        building_age = prop_data.get("building_age_years")
 
         # Descartar si era 'Precio Normal' o tenía descuento negativo
         if "Normal" in badge or disc < 0:
             continue
 
-        # Descartar si no alcanza la superficie mínima exigida (ej: < 48 m2)
+        # Descartar si no alcanza la superficie mínima exigida (ej: < 50 m2)
         if m2_tot < min_m2_filter:
             continue
+
+        # Descartar si excede el precio máximo vigente
+        if max_price_filter and price_val > max_price_filter:
+            continue
+
+        # Descartar si no cumple con el límite de antigüedad del edificio (ej: <= 10 años)
+        if max_antiquity_filter is not None:
+            if building_age is None or building_age > max_antiquity_filter:
+                continue
 
         # Descartar si pertenece a barrios excluidos
         barrio_norm = _norm(prop_data.get("barrio", ""))

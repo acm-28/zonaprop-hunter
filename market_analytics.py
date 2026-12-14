@@ -27,7 +27,7 @@ FALLBACK_DEMAND_VIEWS = {
     "Parque Patricios": 32, "Parque Chacabuco": 32, "Balvanera": 38,
     "Monserrat": 25, "San Nicolas": 28, "San Cristobal": 25,
     "Constitucion": 22, "Villa del Parque": 35, "Paternal": 30,
-    "Agronomia": 32, "Puerto Madero": 60, "Default": 30
+    "Agronomia": 32, "Puerto Madero": 60, "Nueva Pompeya": 24, "Pompeya": 24, "Default": 30
 }
 
 def compute_market_analytics(properties: List[Dict[str, Any]], config: Dict[str, Any], historical_snapshots: List[Dict[str, Any]] = None) -> Dict[str, Any]:
@@ -185,24 +185,24 @@ def compute_market_analytics(properties: List[Dict[str, Any]], config: Dict[str,
             "sales_speed": v["sales_speed"]
         }
 
-    # 4. Distribución de Precios (Rangos hasta 108k USD)
+    # 4. Distribución de Precios (Rangos hasta 125k USD)
     price_ranges = {
-        "under_60k": {"label": "< USD 60.000", "count": 0, "pct": 0.0, "color": "#10b981"},
-        "60k_to_75k": {"label": "USD 60k - 75k", "count": 0, "pct": 0.0, "color": "#38bdf8"},
-        "75k_to_90k": {"label": "USD 75k - 90k", "count": 0, "pct": 0.0, "color": "#818cf8"},
-        "above_90k": {"label": "USD 90k - 108k", "count": 0, "pct": 0.0, "color": "#f97316"}
+        "under_75k": {"label": "< USD 75.000", "count": 0, "pct": 0.0, "color": "#10b981"},
+        "75k_to_95k": {"label": "USD 75k - 95k", "count": 0, "pct": 0.0, "color": "#38bdf8"},
+        "95k_to_110k": {"label": "USD 95k - 110k", "count": 0, "pct": 0.0, "color": "#818cf8"},
+        "above_110k": {"label": "USD 110k - 125k", "count": 0, "pct": 0.0, "color": "#f97316"}
     }
 
     for p in properties:
         val = p.get("price_val", 0)
-        if val < 60000:
-            price_ranges["under_60k"]["count"] += 1
-        elif 60000 <= val < 75000:
-            price_ranges["60k_to_75k"]["count"] += 1
-        elif 75000 <= val < 90000:
-            price_ranges["75k_to_90k"]["count"] += 1
+        if val < 75000:
+            price_ranges["under_75k"]["count"] += 1
+        elif 75000 <= val < 95000:
+            price_ranges["75k_to_95k"]["count"] += 1
+        elif 95000 <= val < 110000:
+            price_ranges["95k_to_110k"]["count"] += 1
         else:
-            price_ranges["above_90k"]["count"] += 1
+            price_ranges["above_110k"]["count"] += 1
 
     total_props = max(1, len(properties))
     for r in price_ranges.values():

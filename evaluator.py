@@ -122,9 +122,10 @@ def evaluate_property(raw_prop: Dict[str, Any], config: Dict[str, Any]) -> Optio
     benchmarks = config.get("neighborhood_benchmarks_usd_m2", {})
     
     min_price = search_cfg.get("min_price_usd", 25000)
-    max_price = search_cfg.get("max_price_usd", 108000)
-    min_m2 = search_cfg.get("min_m2", 48)
-    max_usd_m2_limit = search_cfg.get("max_usd_m2", 2100)
+    max_price = search_cfg.get("max_price_usd", 125000)
+    min_m2 = search_cfg.get("min_m2", 50)
+    max_antiquity_years = search_cfg.get("max_antiquity_years", 10)
+    max_usd_m2_limit = search_cfg.get("max_usd_m2", 2500)
     include_devs = search_cfg.get("include_developments", False)
     
     allowed_barrios = [normalize_text(b) for b in search_cfg.get("allowed_barrios", []) if b]
@@ -145,10 +146,30 @@ def evaluate_property(raw_prop: Dict[str, Any], config: Dict[str, Any]) -> Optio
     if price_val < min_price or price_val > max_price:
         return None
 
-    # 3. Validar Superficie m2 (Estricto >= 48 m2)
+    # 3. Validar Superficie m2 (Estricto >= min_m2, por defecto 50 m2)
     m2_tot = raw_prop.get("m2_tot")
     if not m2_tot or m2_tot < min_m2:
         return None
+
+    # 3.1 Validar Antigüedad del Edificio (Estricto <= max_antiquity_years, por defecto 10 años)
+    building_age_years = raw_prop.get("building_age_years")
+    if max_antiquity_years is not None:
+        if building_age_years is None or building_age_years < 0 or building_age_years > max_antiquity_years:
+            return None
+        # Guardia anti falsos "A estrenar": verificar si el texto menciona explícitamente antigüedad > max_antiquity_years
+        text_age_check = f"{raw_prop.get('title', '')} {raw_prop.get('description', '')}"
+        age_mentions = re.findall(
+            r'(?:antig[üu]edad\s*(?:de|:)?\s*(\d+)\s*a[ñn]os|edificio\s+de\s+(\d+)\s*a[ñn]os|(\d+)\s*a[ñn]os\s+de\s+antig[üu]edad)',
+            text_age_check,
+            re.IGNORECASE
+        )
+        for groups in age_mentions:
+            for g in groups:
+                if g and int(g) > max_antiquity_years:
+                    return None
+        # Descartar menciones claras de edificios antiguos reciclados si figuraban como 0 años
+        if building_age_years == 0 and re.search(r'\b(de\s+[ée]poca|reciclado\s+a\s+nuevo|a\s+reciclar|edificio\s+antiguo|estilo\s+franc[ée]s|estilo\s+cl[áa]sico)\b', text_age_check, re.IGNORECASE):
+            return None
 
     # 4. Descartar cocheras / bauleras
     title_norm = normalize_text(raw_prop.get("title", ""))
@@ -228,6 +249,17 @@ def evaluate_property(raw_prop: Dict[str, Any], config: Dict[str, Any]) -> Optio
     source = raw_prop.get("source", "Zonaprop")
     source_badge = raw_prop.get("source_badge", f"🔵 {source}")
 
+    building_age_formatted = raw_prop.get("building_age_text")
+    if not building_age_formatted:
+        if building_age_years == 0:
+            building_age_formatted = "A estrenar"
+        elif building_age_years == 1:
+            building_age_formatted = "1 año"
+        elif building_age_years is not None:
+            building_age_formatted = f"{building_age_years} años"
+        else:
+            building_age_formatted = "≤ 10 años"
+
     enriched = dict(raw_prop)
     enriched.update({
         "barrio": barrio_name,
@@ -237,6 +269,8 @@ def evaluate_property(raw_prop: Dict[str, Any], config: Dict[str, Any]) -> Optio
         "opportunity_score": opportunity_score,
         "user_views": user_views,
         "user_views_formatted": f"{user_views:,}".replace(",", "."),
+        "building_age_years": building_age_years,
+        "building_age_formatted": building_age_formatted,
         "badge_text": badge_text,
         "badge_class": badge_class,
         "source": source,
