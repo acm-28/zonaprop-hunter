@@ -7929,7 +7929,7 @@
       "barrio": "Nuñez"
     }
   },
-  "last_run": "2026-12-14T18:00:20.005982",
+  "last_run": "2026-12-14T19:30:18.390836",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8879,7 +8879,7 @@
     },
     {
       "date": "2026-12-14",
-      "timestamp": "2026-12-14T18:00:20.038373",
+      "timestamp": "2026-12-14T19:30:18.427435",
       "total_properties": 24,
       "new_today": 1,
       "avg_usd_m2": 1773,
@@ -9944,7 +9944,7 @@
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-14",
       "days_ago": 0,
-      "last_synced": "2026-12-14T18:00:20.005982"
+      "last_synced": "2026-12-14T19:30:18.390836"
     }
   }
 }
