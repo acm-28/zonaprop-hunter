@@ -7954,7 +7954,7 @@
       "barrio": "Caballito"
     }
   },
-  "last_run": "2026-12-16T16:00:15.585379",
+  "last_run": "2026-12-16T19:30:13.925107",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8926,7 +8926,7 @@
     },
     {
       "date": "2026-12-16",
-      "timestamp": "2026-12-16T16:00:15.642715",
+      "timestamp": "2026-12-16T19:30:13.965514",
       "total_properties": 26,
       "new_today": 6,
       "avg_usd_m2": 1781,
@@ -9947,7 +9947,7 @@
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
       "days_ago": 0,
-      "last_synced": "2026-12-16T16:00:15.585379"
+      "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967320": {
       "id": "ZPROP-60967320",
@@ -9991,7 +9991,7 @@
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
       "days_ago": 0,
-      "last_synced": "2026-12-16T16:00:15.585379"
+      "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967318": {
       "id": "ZPROP-60967318",
@@ -10035,7 +10035,7 @@
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-16",
       "days_ago": 0,
-      "last_synced": "2026-12-16T16:00:15.585379"
+      "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60971089": {
       "id": "ZPROP-60971089",
@@ -10079,7 +10079,7 @@
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
       "days_ago": 0,
-      "last_synced": "2026-12-16T16:00:15.585379"
+      "last_synced": "2026-12-16T19:30:13.925107"
     }
   }
 }
