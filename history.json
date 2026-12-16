@@ -7934,7 +7934,7 @@
       "barrio": "Parque Patricios"
     }
   },
-  "last_run": "2026-12-15T16:00:39.119749",
+  "last_run": "2026-12-15T21:28:14.658684",
   "daily_snapshots": [
     {
       "date": "2026-09-01",
@@ -8895,7 +8895,7 @@
     },
     {
       "date": "2026-12-15",
-      "timestamp": "2026-12-15T16:00:39.155382",
+      "timestamp": "2026-12-15T21:28:14.692157",
       "total_properties": 22,
       "new_today": 2,
       "avg_usd_m2": 1778,
@@ -9872,7 +9872,7 @@
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-15",
       "days_ago": 0,
-      "last_synced": "2026-12-15T16:00:39.119749"
+      "last_synced": "2026-12-15T21:28:14.658684"
     }
   }
 }
