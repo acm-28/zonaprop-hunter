@@ -7964,7 +7964,7 @@
       "barrio": "Parque Chacabuco"
     }
   },
-  "last_run": "2026-12-22T16:00:13.326565",
+  "last_run": "2026-12-22T20:11:53.919215",
   "daily_snapshots": [
     {
       "date": "2026-09-08",
@@ -8947,7 +8947,7 @@
     },
     {
       "date": "2026-12-22",
-      "timestamp": "2026-12-22T16:00:13.360304",
+      "timestamp": "2026-12-22T20:11:53.952874",
       "total_properties": 18,
       "new_today": 8,
       "avg_usd_m2": 1768,
@@ -9748,7 +9748,7 @@
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-22",
       "days_ago": 0,
-      "last_synced": "2026-12-22T16:00:13.326565"
+      "last_synced": "2026-12-22T20:11:53.919215"
     }
   }
 }
