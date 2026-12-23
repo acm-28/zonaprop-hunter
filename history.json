@@ -7964,19 +7964,8 @@
       "barrio": "Parque Chacabuco"
     }
   },
-  "last_run": "2026-12-22T20:11:53.919215",
+  "last_run": "2026-12-23T12:00:12.630478",
   "daily_snapshots": [
-    {
-      "date": "2026-09-08",
-      "timestamp": "2026-09-08T19:31:51.501333",
-      "total_properties": 211,
-      "new_today": 176,
-      "avg_usd_m2": 1422,
-      "min_price": 25500,
-      "median_price": 64900,
-      "super_deals_count": 53,
-      "top_neighborhoods": []
-    },
     {
       "date": "2026-09-09",
       "timestamp": "2026-09-09T16:01:29.472176",
@@ -8955,6 +8944,17 @@
       "median_price": 110000,
       "super_deals_count": 3,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-12-23",
+      "timestamp": "2026-12-23T12:00:12.664688",
+      "total_properties": 15,
+      "new_today": 8,
+      "avg_usd_m2": 1744,
+      "min_price": 79000,
+      "median_price": 110000,
+      "super_deals_count": 3,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
@@ -8999,7 +8999,7 @@
       "usd_m2_formatted": "USD 1.494/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60930742": {
@@ -9043,139 +9043,7 @@
       "usd_m2_formatted": "USD 1.875/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 11,
-      "last_synced": "2026-12-14T18:00:20.005982"
-    },
-    "ZPROP-60911773": {
-      "id": "ZPROP-60911773",
-      "title": "Venta de Departamento monoambiente en pb con patio | Villa UrquizaExcelente oportunidad en Villa Urquiza, en una ubicación privilegiada, dentro de un entorno residencial tranquilo, rodeado de calles arboladas y espacios verdes, ideal para quienes buscan calidad de vida, comodidad y buena conectividad. Amplio monoambiente de 50 m² cubiertos en planta baja, con un lindísimo patio propio y grandes ventanales que aportan gran luminosidad, generando una conexión entre el interior y el exterior. Su generosa superficie ofrece múltiples posibilidades de distribución, permitiendo sectorizar cómodamente el espacio para living-comedor, dormitorio y escritorio, adaptándose a diferentes necesidades. Cuenta con cocina independiente, totalmente equipada, con anafe, horno y termotanque eléctrico, además de baño completo. Una distribución funcional que brinda mayor privacidad e independencia, poco habitual en unidades de esta tipología. La propiedad se destaca por su amplitud, luminosidad, patio y ubicación, en una zona de gran atractivo, con cercanía a comercios, servicios, medios de transporte y todo lo necesario para la vida cotidiana. Una excelente opción tanto para vivienda como para inversión, en uno de los barrios más buscados de la Ciudad. En cumplimiento de la Ley 5115, se informa que el inmueble es accesible para personas con movilidad reducida. Corredor interviniente: Milagros Sarachaga cucicba 7799 Paolo Menghi cucicba 9171 cmcpdjlm 1005La tasación, intermediación y la conclusión de las operaciones sobre esta propiedad son actividades exclusivas de este corredor matriculado, conforme las previsiones de la ley 20. 266, la ley caba 2340, la ley provincial 10. 973 y sus modif. Y las normas reglamentarias dictadas por los colegios departamentales. Las medidas, superficies y expensas consignadas en la presente son aproximadas; y al solo efecto orientativo. Los datos definitivos son los que surgirán del título de la propiedad y de los comprobantes respaldatorios.",
-      "description": "Venta de Departamento monoambiente en pb con patio | Villa UrquizaExcelente oportunidad en Villa Urquiza, en una ubicación privilegiada, dentro de un entorno residencial tranquilo, rodeado de calles arboladas y espacios verdes, ideal para quienes buscan calidad de vida, comodidad y buena conectividad. Amplio monoambiente de 50 m² cubiertos en planta baja, con un lindísimo patio propio y grandes ventanales que aportan gran luminosidad, generando una conexión entre el interior y el exterior. Su generosa superficie ofrece múltiples posibilidades de distribución, permitiendo sectorizar cómodamente el espacio para living-comedor, dormitorio y escritorio, adaptándose a diferentes necesidades. Cuenta con cocina independiente, totalmente equipada, con anafe, horno y termotanque eléctrico, además de baño completo. Una distribución funcional que brinda mayor privacidad e independencia, poco habitual en unidades de esta tipología. La propiedad se destaca por su amplitud, luminosidad, patio y ubicación, en una zona de gran atractivo, con cercanía a comercios, servicios, medios de transporte y todo lo necesario para la vida cotidiana. Una excelente opción tanto para vivienda como para inversión, en uno de los barrios más buscados de la Ciudad. En cumplimiento de la Ley 5115, se informa que el inmueble es accesible para personas con movilidad reducida. Corredor interviniente: Milagros Sarachaga cucicba 7799 Paolo Menghi cucicba 9171 cmcpdjlm 1005La tasación, intermediación y la conclusión de las operaciones sobre esta propiedad son actividades exclusivas de este corredor matriculado, conforme las previsiones de la ley 20. 266, la ley caba 2340, la ley provincial 10. 973 y sus modif. Y las normas reglamentarias dictadas por los colegios departamentales. Las medidas, superficies y expensas consignadas en la presente son aproximadas; y al solo efecto orientativo. Los datos definitivos son los que surgirán del título de la propiedad y de los comprobantes respaldatorios.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hace 5 días",
-      "is_new": false,
-      "price_raw": "USD 110.000",
-      "price_val": 110000,
-      "currency": "USD",
-      "expenses_raw": "$ 100.000 Expensas",
-      "expenses_val": 100000,
-      "user_views": 75,
-      "features_raw": "63 m² tot. | 1 amb. | 1 baño",
-      "m2_tot": 63,
-      "m2_cub": null,
-      "ambientes": 1,
-      "dormitorios": null,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Villa Urquiza, Capital Federal",
-      "address": "Holmberg al 3400",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/91/17/73/360x266/2097497008.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-monoambiente-en-pb-con-patio-60911773.html",
-      "is_development": false,
-      "building_age_years": 6,
-      "building_age_text": "6 años",
-      "barrio": "Villa Urquiza",
-      "barrio_benchmark_m2": 2350,
-      "usd_m2": 1746,
-      "discount_pct": 25.7,
-      "opportunity_score": 58,
-      "user_views_formatted": "75",
-      "building_age_formatted": "6 años",
-      "badge_text": "💎 Gran Oportunidad",
-      "badge_class": "badge-great",
-      "price_usd_formatted": "USD 110.000",
-      "usd_m2_formatted": "USD 1.746/m²",
-      "benchmark_formatted": "USD 2.350/m²",
-      "first_seen_date": "2026-12-09",
-      "days_ago": 13,
-      "last_synced": "2026-12-14T18:00:20.005982"
-    },
-    "ZPROP-60911670": {
-      "id": "ZPROP-60911670",
-      "title": "Precio unico! Jb Justo 800 - Espectacular Monoambiente con terraza! - amenities! Apto profesional - opcional cochera (No incluida en el valor) - ideal vivienda O inversion- Ubicado en el corazón de Palermo Hollywood, frente al nuevo Distrito verde. El lugar donde hoy pasan las cosas y se encuentra la movida gastronómica y el diseño. Frente al Shopping Distrito Arcos, Megatlon, a metros del Sanatorio Los Arcos. Excelentes accesos y medios de transporte público, Metrobús, la estación Pacifico del subte “D”. Caracteristicas: - Amplia terraza propia lista para aprovechar el espacio exterior. - Cocina integrada y equipada con horno y anafes de vitro ceramicos, mesada silestone. - Baño completo. - Patio, ideal para lavadero. Amenities: - gym equipado de ultima generación. - sum. - Coworking y sala de reuniones. - Pileta. - Solarium. - Parrilla. - Laundry",
-      "description": "Precio unico! Jb Justo 800 - Espectacular Monoambiente con terraza! - amenities! Apto profesional - opcional cochera (No incluida en el valor) - ideal vivienda O inversion- Ubicado en el corazón de Palermo Hollywood, frente al nuevo Distrito verde. El lugar donde hoy pasan las cosas y se encuentra la movida gastronómica y el diseño. Frente al Shopping Distrito Arcos, Megatlon, a metros del Sanatorio Los Arcos. Excelentes accesos y medios de transporte público, Metrobús, la estación Pacifico del subte “D”. Caracteristicas: - Amplia terraza propia lista para aprovechar el espacio exterior. - Cocina integrada y equipada con horno y anafes de vitro ceramicos, mesada silestone. - Baño completo. - Patio, ideal para lavadero. Amenities: - gym equipado de ultima generación. - sum. - Coworking y sala de reuniones. - Pileta. - Solarium. - Parrilla. - Laundry",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hace 5 días",
-      "is_new": false,
-      "price_raw": "USD 119.000",
-      "price_val": 119000,
-      "currency": "USD",
-      "expenses_raw": "$ 200.000 Expensas",
-      "expenses_val": 200000,
-      "user_views": 94,
-      "features_raw": "52 m² tot. | 1 amb. | 1 baño",
-      "m2_tot": 52,
-      "m2_cub": null,
-      "ambientes": 1,
-      "dormitorios": null,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Palermo Hollywood, Palermo",
-      "address": "Av. Juan Bautista Justo 800",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/91/16/70/360x266/2097493369.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-precio-unico!-jb-justo-800-espectacular-60911670.html",
-      "is_development": false,
-      "building_age_years": 0,
-      "building_age_text": "A estrenar",
-      "barrio": "Palermo",
-      "barrio_benchmark_m2": 3000,
-      "usd_m2": 2288,
-      "discount_pct": 23.7,
-      "opportunity_score": 54,
-      "user_views_formatted": "94",
-      "building_age_formatted": "A estrenar",
-      "badge_text": "💎 Gran Oportunidad",
-      "badge_class": "badge-great",
-      "price_usd_formatted": "USD 119.000",
-      "usd_m2_formatted": "USD 2.288/m²",
-      "benchmark_formatted": "USD 3.000/m²",
-      "first_seen_date": "2026-12-09",
-      "days_ago": 13,
-      "last_synced": "2026-12-14T18:00:20.005982"
-    },
-    "ZPROP-60915039": {
-      "id": "ZPROP-60915039",
-      "title": "Departamento en venta en caba - 3 ambientes luminosos - 2do piso por escalerafinanciacion 60 % resto A convenirapto credito bancariote presentamos una oportunidad única en una de las mejores zonas de la Ciudad Autónoma de Buenos Aires. Este departamento de 3 ambientes se destaca por su luminosidad total, ya que todos los ambientes dan al exterior, ofreciendo una excelente ventilación y luz natural constante. Características principales: 2 Dormitorios: cómodos, ideales para el descanso. Cocina Independiente: Espacio funcional y separado del área social. Baño Completo: Con todos los accesorios. Lavadero: Práctico espacio para tareas del hogar. Su distribución funcional y sus ambientes bien orientados lo convierten en la opción perfecta para quienes buscan confort y calidad de vida en caba. --iapVer datosEn cumplimiento de la leyes provinciales vigentes que regulan el corretaje inmobiliario, Ley Nacional 25. 028, Ley 22. 802 de Lealtad Comercial, Ley 24. 240 de Defensa al Consumidor, y las normas del Código Civil y Comercial de la Nación, se deja constancia de que todas las propiedades publicadas en el perfil de infinity se encuentran a cargo de un profesional matriculado. Los agentes/promotores de negocios no ejercen el corretaje inmobiliario. Todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del martillero y corredor inmobiliario colegiado Nicolas Tavolaro Mat. Cmcpsi Nº 6530 / cucicba Nº 9917. Medidas, superficies y m2 son a solo efecto orientativo, sujetas a plano. Imágenes y videos no contractuales. Expensas sujetas a variación. Para los casos de alquiler de vivienda en caba, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes",
-      "description": "Departamento en venta en caba - 3 ambientes luminosos - 2do piso por escalerafinanciacion 60 % resto A convenirapto credito bancariote presentamos una oportunidad única en una de las mejores zonas de la Ciudad Autónoma de Buenos Aires. Este departamento de 3 ambientes se destaca por su luminosidad total, ya que todos los ambientes dan al exterior, ofreciendo una excelente ventilación y luz natural constante. Características principales: 2 Dormitorios: cómodos, ideales para el descanso. Cocina Independiente: Espacio funcional y separado del área social. Baño Completo: Con todos los accesorios. Lavadero: Práctico espacio para tareas del hogar. Su distribución funcional y sus ambientes bien orientados lo convierten en la opción perfecta para quienes buscan confort y calidad de vida en caba. --iapVer datosEn cumplimiento de la leyes provinciales vigentes que regulan el corretaje inmobiliario, Ley Nacional 25. 028, Ley 22. 802 de Lealtad Comercial, Ley 24. 240 de Defensa al Consumidor, y las normas del Código Civil y Comercial de la Nación, se deja constancia de que todas las propiedades publicadas en el perfil de infinity se encuentran a cargo de un profesional matriculado. Los agentes/promotores de negocios no ejercen el corretaje inmobiliario. Todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del martillero y corredor inmobiliario colegiado Nicolas Tavolaro Mat. Cmcpsi Nº 6530 / cucicba Nº 9917. Medidas, superficies y m2 son a solo efecto orientativo, sujetas a plano. Imágenes y videos no contractuales. Expensas sujetas a variación. Para los casos de alquiler de vivienda en caba, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4, 15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hace 5 días",
-      "is_new": false,
-      "price_raw": "USD 84.900",
-      "price_val": 84900,
-      "currency": "USD",
-      "expenses_raw": "$ 120.000 Expensas",
-      "expenses_val": 120000,
-      "user_views": 42,
-      "features_raw": "52 m² tot. | 3 amb. | 2 dorm. | 1 baño",
-      "m2_tot": 52,
-      "m2_cub": null,
-      "ambientes": 3,
-      "dormitorios": 2,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Almagro, Capital Federal",
-      "address": "Sarmiento al 4100",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/91/50/39/360x266/2097576818.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-en-almagro-apto-credito-60915039.html",
-      "is_development": false,
-      "building_age_years": 0,
-      "building_age_text": "A estrenar",
-      "barrio": "Almagro",
-      "barrio_benchmark_m2": 1850,
-      "usd_m2": 1633,
-      "discount_pct": 11.7,
-      "opportunity_score": 43,
-      "user_views_formatted": "42",
-      "building_age_formatted": "A estrenar",
-      "badge_text": "🏷️ Buen Precio",
-      "badge_class": "badge-good",
-      "price_usd_formatted": "USD 84.900",
-      "usd_m2_formatted": "USD 1.633/m²",
-      "benchmark_formatted": "USD 1.850/m²",
-      "first_seen_date": "2026-12-09",
-      "days_ago": 13,
+      "days_ago": 12,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940672": {
@@ -9219,7 +9087,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940678": {
@@ -9263,7 +9131,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940673": {
@@ -9307,7 +9175,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60917672": {
@@ -9351,7 +9219,7 @@
       "usd_m2_formatted": "USD 2.067/m²",
       "benchmark_formatted": "USD 2.300/m²",
       "first_seen_date": "2026-12-10",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60936967": {
@@ -9395,7 +9263,7 @@
       "usd_m2_formatted": "USD 2.189/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-12-14T17:56:43.561133"
     },
     "ZPROP-60951588": {
@@ -9439,7 +9307,7 @@
       "usd_m2_formatted": "USD 1.875/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-14",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-12-14T19:30:18.390836"
     },
     "ZPROP-60961974": {
@@ -9483,7 +9351,7 @@
       "usd_m2_formatted": "USD 1.202/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-15",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-12-15T21:28:14.658684"
     },
     "ZPROP-60967322": {
@@ -9527,7 +9395,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967320": {
@@ -9571,7 +9439,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967318": {
@@ -9615,7 +9483,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60971089": {
@@ -9659,7 +9527,7 @@
       "usd_m2_formatted": "USD 1.699/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60989034": {
@@ -9703,7 +9571,7 @@
       "usd_m2_formatted": "USD 1.274/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-18",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-12-18T19:30:12.562386"
     },
     "ZPROP-61015632": {
@@ -9713,7 +9581,7 @@
       "source": "Zonaprop",
       "source_badge": "🔵 Zonaprop",
       "publication_date_text": "Publicado hoy",
-      "is_new": true,
+      "is_new": false,
       "price_raw": "USD 79.000",
       "price_val": 79000,
       "currency": "USD",
@@ -9747,7 +9615,7 @@
       "usd_m2_formatted": "USD 1.491/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-22",
-      "days_ago": 0,
+      "days_ago": 1,
       "last_synced": "2026-12-22T20:11:53.919215"
     }
   }
