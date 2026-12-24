@@ -7964,19 +7964,8 @@
       "barrio": "Parque Chacabuco"
     }
   },
-  "last_run": "2026-12-23T16:00:12.174443",
+  "last_run": "2026-12-24T07:20:14.782074",
   "daily_snapshots": [
-    {
-      "date": "2026-09-09",
-      "timestamp": "2026-09-09T16:01:29.472176",
-      "total_properties": 246,
-      "new_today": 211,
-      "avg_usd_m2": 1428,
-      "min_price": 25500,
-      "median_price": 65000,
-      "super_deals_count": 61,
-      "top_neighborhoods": []
-    },
     {
       "date": "2026-09-10",
       "timestamp": "2026-09-10T19:31:36.820097",
@@ -8955,6 +8944,17 @@
       "median_price": 110000,
       "super_deals_count": 3,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp": "2026-12-24T07:20:16.211340",
+      "total_properties": 14,
+      "new_today": 8,
+      "avg_usd_m2": 1721,
+      "min_price": 79000,
+      "median_price": 110000,
+      "super_deals_count": 3,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
@@ -8999,7 +8999,7 @@
       "usd_m2_formatted": "USD 1.494/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60930742": {
@@ -9043,7 +9043,7 @@
       "usd_m2_formatted": "USD 1.875/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940672": {
@@ -9087,7 +9087,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940678": {
@@ -9131,7 +9131,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 11,
+      "days_ago": 12,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60940673": {
@@ -9175,51 +9175,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.000/m²",
       "first_seen_date": "2026-12-12",
-      "days_ago": 11,
-      "last_synced": "2026-12-14T18:00:20.005982"
-    },
-    "ZPROP-60917672": {
-      "id": "ZPROP-60917672",
-      "title": "Amplio monoambiente al frente en piso 13 con vista abierta en Spot StudiosExcelente semipiso de amplias dimensiones ubicado en el piso 13 de Spot Studios, Paraguay 867, al frente y con orientación Oeste. La unidad cuenta con 60, 10 m² totales, de los cuales 54, 85 m² son cubiertos, y se destaca por su amplitud, luminosidad y la vista abierta que le brinda su ubicación en un piso alto. El gran ambiente permite organizar cómodamente distintos sectores de living, comedor y dormitorio, manteniendo una agradable sensación de amplitud. Por su orientación Sur y Oeste recibe muy buena luz natural todo el día, con momentos de sol de mañana y tarde. Cuenta con cocina integrada, baño completo y terminaciones contemporáneas, dentro de un edificio moderno concebido para un uso flexible tanto residencial como profesional. Spot Studios ofrece espacios comunes y amenities pensados para un estilo de vida urbano, entre ellos coworking, terraza rooftop y seguridad las 24 horas. Su ubicación es uno de sus principales atributos, a metros de Plaza San Martín y muy próxima a Florida, Galerías Pacífico, Mercado de los Carruajes, Avenida 9 de Julio, Teatro Colón, Puerto Madero y el corredor de Arroyo y Recoleta. Una propiedad especialmente interesante tanto para vivienda como para inversión, alquiler temporario o uso profesional, por su superficie, piso alto, luminosidad y ubicación estratégica. Las medidas, monto de expensas y abl son aproximadas y al solo efecto orientativo. Las medidas reales surgirán del título de propiedad respectivo. Esta vivienda si/no se encuentra apta para personas con movilidad reducida. La aptitud jurídica y crediticia del inmueble para ser dado en hipoteca dependerá, en definitiva, de la evaluación que realice la entidad prestataria. Cpi Federico Ayerza - Mat. Cucicba 2748.",
-      "description": "Amplio monoambiente al frente en piso 13 con vista abierta en Spot StudiosExcelente semipiso de amplias dimensiones ubicado en el piso 13 de Spot Studios, Paraguay 867, al frente y con orientación Oeste. La unidad cuenta con 60, 10 m² totales, de los cuales 54, 85 m² son cubiertos, y se destaca por su amplitud, luminosidad y la vista abierta que le brinda su ubicación en un piso alto. El gran ambiente permite organizar cómodamente distintos sectores de living, comedor y dormitorio, manteniendo una agradable sensación de amplitud. Por su orientación Sur y Oeste recibe muy buena luz natural todo el día, con momentos de sol de mañana y tarde. Cuenta con cocina integrada, baño completo y terminaciones contemporáneas, dentro de un edificio moderno concebido para un uso flexible tanto residencial como profesional. Spot Studios ofrece espacios comunes y amenities pensados para un estilo de vida urbano, entre ellos coworking, terraza rooftop y seguridad las 24 horas. Su ubicación es uno de sus principales atributos, a metros de Plaza San Martín y muy próxima a Florida, Galerías Pacífico, Mercado de los Carruajes, Avenida 9 de Julio, Teatro Colón, Puerto Madero y el corredor de Arroyo y Recoleta. Una propiedad especialmente interesante tanto para vivienda como para inversión, alquiler temporario o uso profesional, por su superficie, piso alto, luminosidad y ubicación estratégica. Las medidas, monto de expensas y abl son aproximadas y al solo efecto orientativo. Las medidas reales surgirán del título de propiedad respectivo. Esta vivienda si/no se encuentra apta para personas con movilidad reducida. La aptitud jurídica y crediticia del inmueble para ser dado en hipoteca dependerá, en definitiva, de la evaluación que realice la entidad prestataria. Cpi Federico Ayerza - Mat. Cucicba 2748.",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hace 4 días",
-      "is_new": false,
-      "price_raw": "USD 124.000",
-      "price_val": 124000,
-      "currency": "USD",
-      "expenses_raw": "$ 480.000 Expensas",
-      "expenses_val": 480000,
-      "user_views": 61,
-      "features_raw": "60 m² tot. | 1 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 60,
-      "m2_cub": null,
-      "ambientes": 1,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Retiro, Capital Federal",
-      "address": "Paraguay al 800",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/91/76/72/360x266/2097649617.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-ventanales-en-esquina-luminoso-y-amplio-en-retiro-60917672.html",
-      "is_development": false,
-      "building_age_years": 0,
-      "building_age_text": "A estrenar",
-      "barrio": "Retiro",
-      "barrio_benchmark_m2": 2300,
-      "usd_m2": 2067,
-      "discount_pct": 10.1,
-      "opportunity_score": 33,
-      "user_views_formatted": "61",
-      "building_age_formatted": "A estrenar",
-      "badge_text": "🏷️ Buen Precio",
-      "badge_class": "badge-good",
-      "price_usd_formatted": "USD 124.000",
-      "usd_m2_formatted": "USD 2.067/m²",
-      "benchmark_formatted": "USD 2.300/m²",
-      "first_seen_date": "2026-12-10",
-      "days_ago": 13,
+      "days_ago": 12,
       "last_synced": "2026-12-14T18:00:20.005982"
     },
     "ZPROP-60936967": {
@@ -9263,7 +9219,7 @@
       "usd_m2_formatted": "USD 2.189/m²",
       "benchmark_formatted": "USD 2.350/m²",
       "first_seen_date": "2026-12-11",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-14T17:56:43.561133"
     },
     "ZPROP-60951588": {
@@ -9307,7 +9263,7 @@
       "usd_m2_formatted": "USD 1.875/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-14",
-      "days_ago": 9,
+      "days_ago": 10,
       "last_synced": "2026-12-14T19:30:18.390836"
     },
     "ZPROP-60961974": {
@@ -9351,7 +9307,7 @@
       "usd_m2_formatted": "USD 1.202/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-15",
-      "days_ago": 8,
+      "days_ago": 9,
       "last_synced": "2026-12-15T21:28:14.658684"
     },
     "ZPROP-60967322": {
@@ -9395,7 +9351,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967320": {
@@ -9439,7 +9395,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967318": {
@@ -9483,7 +9439,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60971089": {
@@ -9527,7 +9483,7 @@
       "usd_m2_formatted": "USD 1.699/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 7,
+      "days_ago": 8,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60989034": {
@@ -9571,7 +9527,7 @@
       "usd_m2_formatted": "USD 1.274/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-18",
-      "days_ago": 5,
+      "days_ago": 6,
       "last_synced": "2026-12-18T19:30:12.562386"
     },
     "ZPROP-61015632": {
@@ -9615,7 +9571,7 @@
       "usd_m2_formatted": "USD 1.491/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-22",
-      "days_ago": 1,
+      "days_ago": 2,
       "last_synced": "2026-12-22T20:11:53.919215"
     }
   }
