@@ -7969,19 +7969,8 @@
       "barrio": "Recoleta"
     }
   },
-  "last_run": "2026-12-28T19:30:12.666795",
+  "last_run": "2026-12-29T12:00:14.280247",
   "daily_snapshots": [
-    {
-      "date": "2026-09-11",
-      "timestamp": "2026-09-11T12:00:52.907925",
-      "total_properties": 300,
-      "new_today": 265,
-      "avg_usd_m2": 1425,
-      "min_price": 25500,
-      "median_price": 65000,
-      "super_deals_count": 73,
-      "top_neighborhoods": []
-    },
     {
       "date": "2026-09-14",
       "timestamp": "2026-09-14T16:01:16.719803",
@@ -8960,53 +8949,20 @@
       "median_price": 110000,
       "super_deals_count": 2,
       "top_neighborhoods": []
+    },
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T12:00:14.310227",
+      "total_properties": 7,
+      "new_today": 7,
+      "avg_usd_m2": 1732,
+      "min_price": 79000,
+      "median_price": 110000,
+      "super_deals_count": 1,
+      "top_neighborhoods": []
     }
   ],
   "active_deals": {
-    "ZPROP-60961974": {
-      "id": "ZPROP-60961974",
-      "title": "Departamento de 2 ambientes a estrenar con parque propio en planta baja, sobre Av. Entre Ríos 2162, Parque Patricios. Tiene 104 m² totales y 55 m² cubiertos. El estar se abre al parque mediante amplios ventanales. El espacio exterior combina un sector pavimentado con lugar para armar un jardín. El dormitorio en suite tiene vestidor y baño completo con bañera. La unidad también cuenta con toilette de recepción y cocina a gas con alacenas y mesadas de apoyo. El edificio ofrece pileta, solárium, parrilla, sum, laundry de uso común, dos ascensores, cámaras y acceso mediante app. Cerca de la línea H, el Hospital Garrahan y el Hospital Británico. Precio de venta usd 125. 000. Consultanos para coordinar una visita. Binian Tower Propiedades",
-      "description": "Departamento de 2 ambientes a estrenar con parque propio en planta baja, sobre Av. Entre Ríos 2162, Parque Patricios. Tiene 104 m² totales y 55 m² cubiertos. El estar se abre al parque mediante amplios ventanales. El espacio exterior combina un sector pavimentado con lugar para armar un jardín. El dormitorio en suite tiene vestidor y baño completo con bañera. La unidad también cuenta con toilette de recepción y cocina a gas con alacenas y mesadas de apoyo. El edificio ofrece pileta, solárium, parrilla, sum, laundry de uso común, dos ascensores, cámaras y acceso mediante app. Cerca de la línea H, el Hospital Garrahan y el Hospital Británico. Precio de venta usd 125. 000. Consultanos para coordinar una visita. Binian Tower Propiedades",
-      "source": "Zonaprop",
-      "source_badge": "🔵 Zonaprop",
-      "publication_date_text": "Publicado hoy",
-      "is_new": false,
-      "price_raw": "USD 125.000",
-      "price_val": 125000,
-      "currency": "USD",
-      "expenses_raw": "",
-      "expenses_val": null,
-      "user_views": 32,
-      "features_raw": "104 m² tot. | 2 amb. | 1 dorm. | 1 baño",
-      "m2_tot": 104,
-      "m2_cub": null,
-      "ambientes": 2,
-      "dormitorios": 1,
-      "banos": 1,
-      "cocheras": null,
-      "location": "Parque Patricios, Capital Federal",
-      "address": "Avenida Entre Ríos 2162",
-      "image": "https://imgar.zonapropcdn.com/avisos/1/00/60/96/19/74/360x266/2098756704.jpg?isFirstImage=true",
-      "link": "https://www.zonaprop.com.ar/propiedades/clasificado/veclappa-2-ambientes-a-estrenar-con-parque-propio-entre-rios-60961974.html",
-      "is_development": false,
-      "building_age_years": 0,
-      "building_age_text": "A estrenar",
-      "barrio": "Parque Patricios",
-      "barrio_benchmark_m2": 1750,
-      "usd_m2": 1202,
-      "discount_pct": 31.3,
-      "opportunity_score": 58,
-      "user_views_formatted": "32",
-      "building_age_formatted": "A estrenar",
-      "badge_text": "🔥 Super Oportunidad",
-      "badge_class": "badge-super",
-      "price_usd_formatted": "USD 125.000",
-      "usd_m2_formatted": "USD 1.202/m²",
-      "benchmark_formatted": "USD 1.750/m²",
-      "first_seen_date": "2026-12-15",
-      "days_ago": 13,
-      "last_synced": "2026-12-15T21:28:14.658684"
-    },
     "ZPROP-60967322": {
       "id": "ZPROP-60967322",
       "title": "Semipiso. Departamento de 3 Ambientes. Luminoso. Cocina y baño reciclados. Lavadero. 2 Amplios dormitorios c/ Placard reciclados e interiores. Pisos de parquet plastificados. Muy buen estado de uso y conservación. Luminoso y ventilado. Cableado eléctrico y caños de agua y gas nuevos. Calefaccion por estufa y un aire frío calor. Puerta Blindada. Barrio: Caballito. A 100 metros de Acoyte y 400 metros de Av. Rivadavia. Cochera cubierta opcional!! Sin balcon pero con una amplia terraza en el edificio en el ultimo piso. Transportes Cercanos Colectivos: 2, 5, 8, 15, 25, 26, 36, 42, 49, 53, 55, 65, 84, 85, 86, 88, 92, 96, 103, 104, 119, 132, 135, 136, 141, 163, 172, 180, 181. Subtes (Metro): acoyte (Línea A).",
@@ -9048,7 +9004,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967320": {
@@ -9092,7 +9048,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60967318": {
@@ -9136,7 +9092,7 @@
       "usd_m2_formatted": "USD 1.833/m²",
       "benchmark_formatted": "USD 2.100/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60971089": {
@@ -9180,7 +9136,7 @@
       "usd_m2_formatted": "USD 1.699/m²",
       "benchmark_formatted": "USD 2.150/m²",
       "first_seen_date": "2026-12-16",
-      "days_ago": 12,
+      "days_ago": 13,
       "last_synced": "2026-12-16T19:30:13.925107"
     },
     "ZPROP-60989034": {
@@ -9224,7 +9180,7 @@
       "usd_m2_formatted": "USD 1.274/m²",
       "benchmark_formatted": "USD 1.850/m²",
       "first_seen_date": "2026-12-18",
-      "days_ago": 10,
+      "days_ago": 11,
       "last_synced": "2026-12-18T19:30:12.562386"
     },
     "ZPROP-61015632": {
@@ -9268,7 +9224,7 @@
       "usd_m2_formatted": "USD 1.491/m²",
       "benchmark_formatted": "USD 1.750/m²",
       "first_seen_date": "2026-12-22",
-      "days_ago": 6,
+      "days_ago": 7,
       "last_synced": "2026-12-22T20:11:53.919215"
     },
     "ZPROP-61030530": {
@@ -9312,7 +9268,7 @@
       "usd_m2_formatted": "USD 2.164/m²",
       "benchmark_formatted": "USD 2.600/m²",
       "first_seen_date": "2026-12-24",
-      "days_ago": 4,
+      "days_ago": 5,
       "last_synced": "2026-12-24T12:00:15.165538"
     }
   }
